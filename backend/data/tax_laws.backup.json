@@ -1,0 +1,1672 @@
+{
+  "meta": {
+    "version": "1.2.0",
+    "last_updated": "2026-12-04",
+    "schema_hint": "To add a new tax rule without changing any code, append a new object inside the 'laws' array with: id, track ('external' | 'internal' | 'both'), category, question_ar, question_en, keywords_ar, keywords_en, answer_ar, answer_en, reference_ar, reference_en, effective_date, optional deadline_alert_ar / deadline_alert_en, related_questions_ar (3 items), related_questions_en (3 items).",
+    "default_reference_ar": "قانون الإجراءات الضريبية الموحد رقم 206 لسنة 2020 ولائحته التنفيذية",
+    "default_reference_en": "Unified Tax Procedures Law No. 206 of 2020 and its Executive Regulations",
+    "default_effective_date": "2020-10-20",
+    "disclaimer_ar": "تنويه هام: هذه الإجابة استرشادية وتوعوية فقط استناداً إلى المصادر الضريبية المعتمدة، ولا تُعد رأياً ملزماً لمصلحة الضرائب المصرية أو فتوى ضريبية.",
+    "disclaimer_en": "Important Disclaimer: This response is for informational and guidance purposes only based on approved tax sources and does not constitute a binding opinion of the Egyptian Tax Authority or a tax fatwa."
+  },
+  "categories": [
+    {
+      "id": "income_tax",
+      "name_ar": "ضريبة الدخل",
+      "name_en": "Income Tax"
+    },
+    {
+      "id": "vat",
+      "name_ar": "ضريبة القيمة المضافة",
+      "name_en": "Value Added Tax (VAT)"
+    },
+    {
+      "id": "procedures",
+      "name_ar": "الإجراءات والإقرارات",
+      "name_en": "Procedures & Filings"
+    },
+    {
+      "id": "digital",
+      "name_ar": "الفاتورة والإيصال الإلكتروني",
+      "name_en": "E-Invoicing & E-Receipt"
+    },
+    {
+      "id": "sme",
+      "name_ar": "المشروعات الصغيرة والمتوسطة",
+      "name_en": "SMEs Simplified Regime"
+    },
+    {
+      "id": "facilitation_2025",
+      "name_ar": "حزمة التيسيرات الضريبية 2025–2026",
+      "name_en": "Tax Facilitation 2025–2026"
+    },
+    {
+      "id": "audit_internal",
+      "name_ar": "الفحص والطعون (داخلي)",
+      "name_en": "Audit & Appeals (Internal)"
+    }
+  ],
+  "laws": [
+    {
+      "id": "law-income-filing-deadlines",
+      "track": "both",
+      "category": "procedures",
+      "base_frequency": 42,
+      "question_ar": "ما هي مواعيد تقديم الإقرار الضريبي السنوي لضريبة الدخل للأفراد والشركات؟",
+      "question_en": "What are the annual income tax return filing deadlines for individuals and corporations?",
+      "keywords_ar": [
+        "إقرار",
+        "إقرارات",
+        "ميعاد",
+        "مواعيد",
+        "تقديم",
+        "ضريبة الدخل",
+        "سنوي",
+        "الأفراد",
+        "الشركات",
+        "يناير",
+        "مارس",
+        "أبريل"
+      ],
+      "keywords_en": [
+        "income tax",
+        "return",
+        "filing",
+        "deadline",
+        "annual",
+        "individuals",
+        "corporations",
+        "march",
+        "april"
+      ],
+      "answer_ar": "يلتزم الممول من الأشخاص الطبيعيين (الأفراد والمنشآت الفردية) بتقديم الإقرار الضريبي السنوي قبل أول أبريل من كل سنة تالية لانتهاء الفترة الضريبية (خلال الفترة من 1 يناير حتى 31 مارس). أما الأشخاص الاعتبارية (الشركات) فتلتزم بتقديم الإقرار قبل أول مايو من كل سنة أو خلال أربعة أشهر تالية لتاريخ انتهاء السنة المالية.",
+      "answer_en": "Natural persons (individuals and sole proprietorships) must file their annual income tax return before April 1 of the year following the end of the tax period (between January 1 and March 31). Legal persons (corporations) must file before May 1 or within four months following the end of their fiscal year.",
+      "internal_notes_ar": "توجيه للمأمور: يُتحقق من تاريخ الإرسال الإلكتروني على المنظومة الموحدة قبل احتساب غرامة التأخير، مع مراعاة العطلات الرسمية إذا صادفت اليوم الأخير للمهلة.",
+      "internal_notes_en": "Staff Guidance: Verify the electronic submission timestamp on the unified portal before assessing late-filing penalties, accounting for official holidays if the deadline falls on a weekend/holiday.",
+      "reference_ar": "المادة (31) من قانون الإجراءات الضريبية الموحد رقم 206 لسنة 2020",
+      "reference_en": "Article (31) of the Unified Tax Procedures Law No. 206 of 2020",
+      "effective_date": "2020-10-20",
+      "deadline_alert_ar": "تنبيه مهلة: ينتهي ميعاد تقديم إقرارات الأفراد في 31 مارس، والشركات في 30 أبريل (أو خلال 4 أشهر من انتهاء السنة المالية).",
+      "deadline_alert_en": "Deadline Alert: Individual annual returns are due by March 31, and corporate returns by April 30 (or 4 months post fiscal year-end).",
+      "related_questions_ar": [
+        "ما هي غرامة التأخير في تقديم الإقرار الضريبي؟",
+        "كيف أعدل الإقرار الضريبي بعد تقديمه؟",
+        "ما هي شرائح ضريبة الدخل والمرتبات الحالية؟"
+      ],
+      "related_questions_en": [
+        "What is the penalty for late filing of a tax return?",
+        "How can I submit an amended tax return?",
+        "What are the current income and salary tax brackets?"
+      ]
+    },
+    {
+      "id": "law-vat-threshold",
+      "track": "external",
+      "category": "vat",
+      "base_frequency": 38,
+      "question_ar": "ما هو حد التسجيل في ضريبة القيمة المضافة وما هو السعر العام للضريبة؟",
+      "question_en": "What is the VAT registration threshold and the standard VAT rate?",
+      "keywords_ar": [
+        "قيمة مضافة",
+        "حد التسجيل",
+        "500",
+        "خمسمائة",
+        "14%",
+        "نسبة",
+        "سعر الضريبة",
+        "تسجيل"
+      ],
+      "keywords_en": [
+        "vat",
+        "value added tax",
+        "threshold",
+        "registration",
+        "500000",
+        "rate",
+        "14%"
+      ],
+      "answer_ar": "يبلغ حد التسجيل الإلزامي في ضريبة القيمة المضافة 500,000 جنيه مصري خلال 12 شهراً متصلة أو غير متصلة من تاريخ بدء النشاط، باستثناء مستوردي السلع الخاضعة والمنتجين والمستوردين لسلع الجدول الملتزمين بالتسجيل مهما بلغ حجم تعاملاتهم. السعر العام لضريبة القيمة المضافة هو 14% على السلع والخدمات، مع وجود نسبة 5% للآلات والمعدات المستخدمة في الإنتاج (بخلاف سيارات الركوب) وسعر صفر للسلع والخدمات المصدرة.",
+      "answer_en": "The mandatory VAT registration threshold is EGP 500,000 in annual turnover over any 12 consecutive or non-consecutive months, except for importers and producers/importers of schedule goods who must register regardless of turnover. The standard VAT rate is 14%, with a reduced 5% rate on production machinery and equipment (excluding passenger cars) and a 0% rate on exports.",
+      "reference_ar": "المادتان (3) و(16) من قانون الضريبة على القيمة المضافة رقم 67 لسنة 2016 وتعديلاته بالقانون 3 لسنة 2022",
+      "reference_en": "Articles (3) & (16) of VAT Law No. 67 of 2016 as amended by Law No. 3 of 2022",
+      "effective_date": "2022-01-27",
+      "related_questions_ar": [
+        "ما هي مواعيد تقديم إقرار ضريبة القيمة المضافة الشهري؟",
+        "هل يجوز التسجيل الاختياري في ضريبة القيمة المضافة؟",
+        "ما هي ضوابط الانضمام لمنظومة الفاتورة الإلكترونية؟"
+      ],
+      "related_questions_en": [
+        "What is the monthly VAT return filing deadline?",
+        "Is voluntary VAT registration permitted below the threshold?",
+        "What are the requirements for joining the E-Invoicing system?"
+      ]
+    },
+    {
+      "id": "law-vat-monthly-return",
+      "track": "both",
+      "category": "vat",
+      "base_frequency": 29,
+      "question_ar": "ما هي مواعيد تقديم إقرار ضريبة القيمة المضافة الشهري؟",
+      "question_en": "What is the monthly VAT return filing deadline?",
+      "keywords_ar": [
+        "إقرار القيمة المضافة",
+        "شهري",
+        "ميعاد",
+        "القيمة المضافة",
+        "30 يوم",
+        "الشهر التالي"
+      ],
+      "keywords_en": [
+        "monthly vat",
+        "vat return",
+        "deadline",
+        "following month",
+        "30 days"
+      ],
+      "answer_ar": "يلتزم المسجل بتقديم إقرار شهري إلكتروني عن ضريبة القيمة المضافة وضريبة الجدول (أو كليهما) خلال الشهر التالي لانتهاء الفترة الضريبية (حتى اليوم الأخير من الشهر التالي)، حتى وإن لم يحقق مبيعات أو لم يقم بأداء خدمات خاضعة للضريبة خلال الشهر.",
+      "answer_en": "Registered taxpayers must file an electronic monthly VAT and/or schedule tax return by the end of the month following the end of the tax period, even if no taxable sales or services occurred during that month (nil return).",
+      "internal_notes_ar": "توجيه للمأمور: تطبيق المادة 31 فقرة (ب) من القانون 206 لسنة 2020 وتوحيد الموعد ليكون خلال الشهر التالي بدلاً من الشهرين السابقين قبل التعديل.",
+      "internal_notes_en": "Staff Guidance: Apply Article 31(b) of Law 206/2020 enforcing the unified one-month following filing window.",
+      "reference_ar": "المادة (31 / أ) من قانون الإجراءات الضريبية الموحد رقم 206 لسنة 2020",
+      "reference_en": "Article (31/a) of Unified Tax Procedures Law No. 206 of 2020",
+      "effective_date": "2020-10-20",
+      "related_questions_ar": [
+        "ما هو حد التسجيل في ضريبة القيمة المضافة وما هو السعر العام للضريبة؟",
+        "ما هي غرامة التأخير في تقديم الإقرار الضريبي؟",
+        "ما هي ضوابط الانضمام لمنظومة الفاتورة الإلكترونية؟"
+      ],
+      "related_questions_en": [
+        "What is the VAT registration threshold and the standard VAT rate?",
+        "What is the penalty for late filing of a tax return?",
+        "What are the requirements for joining the E-Invoicing system?"
+      ]
+    },
+    {
+      "id": "law-e-invoicing",
+      "track": "both",
+      "category": "digital",
+      "base_frequency": 34,
+      "question_ar": "ما هي ضوابط الانضمام لمنظومة الفاتورة الإلكترونية وأثرها على خصم التكاليف؟",
+      "question_en": "What are the requirements for joining the E-Invoicing system and its impact on cost deduction?",
+      "keywords_ar": [
+        "فاتورة إلكترونية",
+        "الفاتورة الإلكترونية",
+        "توقيع إلكتروني",
+        "ختم إلكتروني",
+        "خصم التكاليف",
+        "رد الضريبة",
+        "b2b"
+      ],
+      "keywords_en": [
+        "e-invoice",
+        "e-invoicing",
+        "electronic invoice",
+        "digital signature",
+        "deduction",
+        "cost",
+        "b2b"
+      ],
+      "answer_ar": "تلتزم الشركات والمنشآت التي تبيع لكيانات أعمال أخرى (B2B) بالتسجيل في منظومة الفاتورة الإلكترونية والحصول على ختم أو توقيع إلكتروني وتكويد السلع والخدمات (GS1 أو EGS). ولا يُعتد في إثبات التكاليف واجبة الخصم أو رد ضريبة القيمة المضافة إلا بالفواتير الإلكترونية الصادرة عبر المنظومة وفقاً للضوابط المقررة.",
+      "answer_en": "Businesses conducting B2B transactions must register on the E-Invoicing portal, obtain an electronic seal/signature, and standardize item codes (GS1 or EGS). Only compliant e-invoices issued through the system are accepted for deducting business expenses or claiming VAT input tax credits/refunds.",
+      "internal_notes_ar": "توجيه للمأمور: عند فحص إقرارات الدخل والقيمة المضافة، يُرفض اعتماد أي فاتورة ورقية غير مستثناة صادرة من ممول مُلزم بالمنظومة بعد تاريخ إلزامه.",
+      "internal_notes_en": "Staff Guidance: During Income/VAT audits, disallow paper invoices issued by mandated taxpayers after their official onboarding effective date unless covered by a formal exemption.",
+      "reference_ar": "المادة (35) من قانون الإجراءات الضريبية الموحد رقم 206 لسنة 2020 وقرار وزير المالية رقم 188 لسنة 2020",
+      "reference_en": "Article (35) of Unified Tax Procedures Law No. 206 of 2020 & Ministerial Decree No. 188 of 2020",
+      "effective_date": "2020-11-15",
+      "related_questions_ar": [
+        "ما الفرق بين الفاتورة الإلكترونية والإيصال الإلكتروني؟",
+        "ما هي غرامة عدم الالتزام بإصدار الفواتير الإلكترونية؟",
+        "كيف يتم التحقق من صحة الفاتورة الإلكترونية أثناء الفحص؟"
+      ],
+      "related_questions_en": [
+        "What is the difference between an E-Invoice and an E-Receipt?",
+        "What are the penalties for failing to issue electronic invoices?",
+        "How are electronic invoices verified during an audit?"
+      ]
+    },
+    {
+      "id": "law-e-receipt",
+      "track": "external",
+      "category": "digital",
+      "base_frequency": 24,
+      "question_ar": "ما الفرق بين الفاتورة الإلكترونية والإيصال الإلكتروني؟",
+      "question_en": "What is the difference between an E-Invoice and an E-Receipt?",
+      "keywords_ar": [
+        "إيصال إلكتروني",
+        "الإيصال",
+        "المستهلك النهائي",
+        "b2c",
+        "b2b",
+        "فرق",
+        "نقاط البيع",
+        "pos"
+      ],
+      "keywords_en": [
+        "e-receipt",
+        "electronic receipt",
+        "b2c",
+        "final consumer",
+        "pos",
+        "difference"
+      ],
+      "answer_ar": "الفاتورة الإلكترونية (B2B) تُصدر في التعاملات بين شركة وأخرى مسجلة، وتستلزم توقيعاً أو ختماً إلكترونياً وبيانات المشتري. أما الإيصال الإلكتروني (B2C) فيُصدر عبر نقاط البيع (POS) أو الأنظمة المماثلة للمستهلك النهائي مباشرة دون اشتراط توقيع إلكتروني على كل إيصال أو تسجيل بيانات المستهلك إلا عند تجاوز حد قانوني محدد.",
+      "answer_en": "An E-Invoice (B2B) is issued for transactions between businesses and requires an electronic seal/signature and buyer tax details. An E-Receipt (B2C) is generated via POS systems for end consumers directly, without requiring per-receipt digital signatures or buyer identification unless a statutory threshold is exceeded.",
+      "reference_ar": "المادة (37) من قانون الإجراءات الضريبية الموحد رقم 206 لسنة 2020 والقرار الوزاري رقم 230 لسنة 2022",
+      "reference_en": "Article (37) of Unified Tax Procedures Law No. 206 of 2020 & Ministerial Decree No. 230 of 2022",
+      "effective_date": "2022-07-01",
+      "related_questions_ar": [
+        "ما هي ضوابط الانضمام لمنظومة الفاتورة الإلكترونية وأثرها على خصم التكاليف؟",
+        "هل المشروعات الصغيرة ملزمة بمنظومة الإيصال الإلكتروني؟",
+        "ما هي مواعيد تقديم إقرار ضريبة القيمة المضافة الشهري؟"
+      ],
+      "related_questions_en": [
+        "What are the requirements for joining the E-Invoicing system and its impact on cost deduction?",
+        "Are SMEs required to join the E-Receipt system?",
+        "What is the monthly VAT return filing deadline?"
+      ]
+    },
+    {
+      "id": "law-salary-tax-brackets",
+      "track": "both",
+      "category": "income_tax",
+      "base_frequency": 36,
+      "question_ar": "ما هي شرائح ضريبة الدخل والمرتبات الحالية وحد الإعفاء الشخصي؟",
+      "question_en": "What are the current income and salary tax brackets and personal exemption limit?",
+      "keywords_ar": [
+        "شرائح",
+        "ضريبة المرتبات",
+        "إعفاء",
+        "حد الإعفاء",
+        "الدخل",
+        "40000",
+        "20000",
+        "أجور"
+      ],
+      "keywords_en": [
+        "brackets",
+        "salary tax",
+        "personal exemption",
+        "income",
+        "wages",
+        "40000",
+        "payroll"
+      ],
+      "answer_ar": "تبدأ الشريحة المعفاة من صافي الدخل السنوي للأفراد من 40,000 جنيه مصري، بالإضافة إلى إعفاء شخصي للمرتبات قدره 20,000 جنيه سنوياً (ليصل إجمالي الإعفاء الأساسي للموظف إلى 60,000 جنيه قبل خصم التأمينات). ثم تتدرج الشرائح التصاعدية بنسبة 10%، 15%، 20%، 22.5%، 25%، وصولاً إلى 27.5% لأصحاب الدخول العليا وفقاً لمستوى صافي الدخل.",
+      "answer_en": "The zero-tax income bracket covers annual net income up to EGP 40,000, in addition to a personal salary exemption of EGP 20,000 per year (bringing basic employee relief to EGP 60,000 prior to social insurance deductions). Progressive brackets then apply at 10%, 15%, 20%, 22.5%, 25%, and up to 27.5% for higher-income tiers.",
+      "internal_notes_ar": "توجيه للمأمور: عند فحص تسويات المرتبات السنوية، يُراعى تطبيق القانون رقم 7 لسنة 2024 بتعديل المادة (8) و(13) اعتباراً من أول مارس 2024 للمرتبات، ومن الفترة الضريبية المنتهية بعد العمل بالقانون للأنشطة التجارية.",
+      "internal_notes_en": "Staff Guidance: When auditing annual payroll reconciliations, apply Law No. 7 of 2024 amending Articles 8 & 13 effective March 1, 2024 for salaries, and for tax periods ending after enactment for commercial/professional income.",
+      "reference_ar": "المادتان (8) و(13) من قانون الضريبة على الدخل رقم 91 لسنة 2005 والمعدل بالقانون رقم 7 لسنة 2024",
+      "reference_en": "Articles (8) & (13) of Income Tax Law No. 91 of 2005 as amended by Law No. 7 of 2024",
+      "effective_date": "2024-03-01",
+      "related_questions_ar": [
+        "ما هي مواعيد تقديم الإقرار الضريبي السنوي لضريبة الدخل للأفراد والشركات؟",
+        "ما هي التزامات جهة العمل في توريد ضريبة المرتبات؟",
+        "كيف يستفيد أصحاب المشروعات الصغيرة من الضريبة القطعية؟"
+      ],
+      "related_questions_en": [
+        "What are the annual income tax return filing deadlines for individuals and corporations?",
+        "What are the employer's obligations for remitting payroll tax?",
+        "How do SMEs benefit from the simplified lump-sum tax regime?"
+      ]
+    },
+    {
+      "id": "law-sme-simplified-tax",
+      "track": "both",
+      "category": "sme",
+      "base_frequency": 31,
+      "question_ar": "كيف يستفيد أصحاب المشروعات الصغيرة ومتناهية الصغر من المعاملة الضريبية المبسطة؟",
+      "question_en": "How do micro and small enterprises benefit from the simplified tax regime?",
+      "keywords_ar": [
+        "مشروعات صغيرة",
+        "متناهية الصغر",
+        "152",
+        "قطعية",
+        "نسبية",
+        "مبسطة",
+        "رقم الأعمال",
+        "رسم تنمية"
+      ],
+      "keywords_en": [
+        "sme",
+        "small business",
+        "micro",
+        "simplified",
+        "lump sum",
+        "152",
+        "turnover"
+      ],
+      "answer_ar": "تخضع المشروعات المسجلة وفق قانون تنمية المشروعات لضريبة قطعية أو نسبية مبسطة بناءً على حجم الأعمال السنوي بدلاً من المحاسبة المعقدة عن صافي الأرباح (تتراوح بين مبلغ قطعي سنوي للمشروعات التي يقل حجم أعمالها عن مليون جنيه ونسبة مئوية مخفضة من حجم الأعمال حتى 10 ملايين جنيه، مع حوافز وتيسيرات أحدث للتسجيل الطوعي دون محاسبة عن الفترات السابقة).",
+      "answer_en": "Qualifying SMEs benefit from a simplified fixed or turnover-based tax regime instead of complex net-profit accounting—ranging from a modest annual flat fee for turnover below EGP 1 million to low turnover-based percentages up to EGP 10 million, alongside streamlined voluntary registration incentives without retroactive examination.",
+      "internal_notes_ar": "توجيه للمأمور: يُشترط التحقق من وجود شهادة تصنيف صادرة من جهاز تنمية المشروعات المتوسطة والصغيرة ومتناهية الصغر، وعدم تقسيم النشاط للاستفادة بغير وجه حق.",
+      "internal_notes_en": "Staff Guidance: Verify the valid classification certificate issued by MSMEDA and check against artificial business splitting aimed at improper threshold qualification.",
+      "reference_ar": "المادتان (93) و(94) من قانون تنمية المشروعات رقم 152 لسنة 2020 وتعديلات التيسيرات الضريبية",
+      "reference_en": "Articles (93) & (94) of SME Development Law No. 152 of 2020 and subsequent tax facilitation amendments",
+      "effective_date": "2020-07-16",
+      "related_questions_ar": [
+        "ما هي مواعيد تقديم الإقرار الضريبي السنوي لضريبة الدخل للأفراد والشركات؟",
+        "ما هو حد التسجيل في ضريبة القيمة المضافة وما هو السعر العام للضريبة؟",
+        "ما هي إجراءات إيقاف الملف الضريبي مؤقتاً أو نهائياً؟"
+      ],
+      "related_questions_en": [
+        "What are the annual income tax return filing deadlines for individuals and corporations?",
+        "What is the VAT registration threshold and the standard VAT rate?",
+        "What are the procedures for temporary or permanent tax file suspension?"
+      ]
+    },
+    {
+      "id": "law-late-filing-penalty",
+      "track": "both",
+      "category": "procedures",
+      "base_frequency": 27,
+      "question_ar": "ما هي غرامة التأخير في تقديم الإقرار الضريبي؟",
+      "question_en": "What is the penalty for late filing of a tax return?",
+      "keywords_ar": [
+        "غرامة",
+        "عقوبة",
+        "تأخير",
+        "تقديم الإقرار",
+        "عدم تقديم",
+        "مقابل تأخير",
+        "60 يوم"
+      ],
+      "keywords_en": [
+        "penalty",
+        "fine",
+        "late filing",
+        "delay",
+        "60 days",
+        "sanction"
+      ],
+      "answer_ar": "يعاقب على التأخير في تقديم الإقرار الضريبي مدة لا تجاوز 60 يوماً بغرامة لا تقل عن 3,000 جنيه ولا تجاوز 50,000 جنيه. وإذا تجاوز التأخير 60 يوماً، تشدد الغرامة لتبدأ من 50,000 جنيه وتصل إلى 2,000,000 جنيه، مع استحقاق مقابل التأخير على الضريبة غير المسددة وفقاً لسعر الائتمان والخصم المعلن من البنك المركزي مضافاً إليه 2%.",
+      "answer_en": "Filing a tax return up to 60 days late incurs a fine between EGP 3,000 and EGP 50,000. Delays exceeding 60 days trigger stricter fines ranging from EGP 50,000 up to EGP 2,000,000, in addition to late-payment interest calculated at the Central Bank credit and discount rate plus 2%.",
+      "internal_notes_ar": "توجيه للمأمور: في حالة التصالح قبل رفع الدعوى الجنائية أو أثناء نظرها، يتم احتساب نسب التصالح القانونية المنصوص عليها بالمادة (74) من القانون 206 لسنة 2020.",
+      "internal_notes_en": "Staff Guidance: If the taxpayer requests reconciliation prior to or during criminal proceedings, apply the statutory settlement percentages under Article (74) of Law 206/2020.",
+      "reference_ar": "المادتان (69) و(70) من قانون الإجراءات الضريبية الموحد رقم 206 لسنة 2020",
+      "reference_en": "Articles (69) & (70) of Unified Tax Procedures Law No. 206 of 2020",
+      "effective_date": "2020-10-20",
+      "related_questions_ar": [
+        "ما هي مواعيد تقديم الإقرار الضريبي السنوي لضريبة الدخل للأفراد والشركات؟",
+        "كيف أعدل الإقرار الضريبي بعد تقديمه؟",
+        "ما هي إجراءات التظلم والطعن على تقديرات المصلحة؟"
+      ],
+      "related_questions_en": [
+        "What are the annual income tax return filing deadlines for individuals and corporations?",
+        "How can I submit an amended tax return?",
+        "What are the procedures for objecting to and appealing tax assessments?"
+      ]
+    },
+    {
+      "id": "law-amended-return",
+      "track": "external",
+      "category": "procedures",
+      "base_frequency": 21,
+      "question_ar": "كيف أعدل الإقرار الضريبي بعد تقديمه؟",
+      "question_en": "How can I submit an amended tax return?",
+      "keywords_ar": [
+        "تعديل الإقرار",
+        "إقرار معدل",
+        "خطأ",
+        "تصحيح",
+        "استدراك",
+        "بعد تقديم"
+      ],
+      "keywords_en": [
+        "amend",
+        "amended return",
+        "correct",
+        "mistake",
+        "revise"
+      ],
+      "answer_ar": "يحق للممول تقديم إقرار ضريبي معدل خلال 30 يوماً من الموعد القانوني لتقديم الإقرار الأصلي إذا اكتشف سهواً أو خطأ في الإقرار المقدم، وفي هذه الحالة يحل الإقرار المعدل محل الأصلي. وإذا تم التعديل بعد 30 يوماً وقبل إخطار الممول بالفحص، يُعتد بالتعديل مع سداد فروق الضريبة ومقابل التأخير المستحق.",
+      "answer_en": "A taxpayer may submit an amended tax return within 30 days of the statutory filing deadline if an omission or error is discovered, replacing the original return. Amendments filed after 30 days—prior to receiving a tax audit notice—remain valid upon settling any tax differences and applicable late-payment interest.",
+      "reference_ar": "المادة (33) من قانون الإجراءات الضريبية الموحد رقم 206 لسنة 2020",
+      "reference_en": "Article (33) of Unified Tax Procedures Law No. 206 of 2020",
+      "effective_date": "2020-10-20",
+      "related_questions_ar": [
+        "ما هي غرامة التأخير في تقديم الإقرار الضريبي؟",
+        "ما هي مواعيد تقديم الإقرار الضريبي السنوي لضريبة الدخل للأفراد والشركات؟",
+        "ما هي إجراءات إيقاف الملف الضريبي مؤقتاً أو نهائياً؟"
+      ],
+      "related_questions_en": [
+        "What is the penalty for late filing of a tax return?",
+        "What are the annual income tax return filing deadlines for individuals and corporations?",
+        "What are the procedures for temporary or permanent tax file suspension?"
+      ]
+    },
+    {
+      "id": "law-withholding-tax",
+      "track": "both",
+      "category": "income_tax",
+      "base_frequency": 23,
+      "question_ar": "ما هي نسب الخصم والتحصيل تحت حساب الضريبة (ضريبة المنبع) ومواعيد توريدها؟",
+      "question_en": "What are the withholding tax (under-account deduction) rates and remittance deadlines?",
+      "keywords_ar": [
+        "الخصم والتحصيل",
+        "تحت حساب الضريبة",
+        "نموذج 41",
+        "توريد",
+        "1%",
+        "3%",
+        "5%",
+        "استقطاع"
+      ],
+      "keywords_en": [
+        "withholding",
+        "under account",
+        "form 41",
+        "deduction",
+        "1%",
+        "3%",
+        "5%",
+        "remittance"
+      ],
+      "answer_ar": "تلتزم الجهات المحددة قانوناً بخصم نسبة تحت حساب الضريبة عند سداد أي مبلغ يزيد على 300 جنيه للشخص الطبيعي أو الاعتباري بواقع: 1% على المشتريات والتوريدات والمقاولات، و3% على الخدمات، و5% على العمولات والسمسرة والمهن غير التجارية (أو النسب المحدثة المقررة). ويتم التوريد ربع سنوياً عبر نموذج (41) الإلكتروني خلال شهور أبريل، يوليو، أكتوبر، ويناير.",
+      "answer_en": "Designated entities must deduct withholding tax on payments exceeding EGP 300 at statutory rates: 1% for supplies and contracting, 3% for services, and 5% for commissions, brokerage, and non-commercial professional services. Amounts are remitted quarterly via electronic Form 41 during April, July, October, and January.",
+      "internal_notes_ar": "توجيه للمأمور: مراجعة مطابقة نماذج 41 المخصومة من الممول مع بيانات شبكة الخصم والتحصيل قبل اعتماد خصمها من الضريبة المستحقة بالإقرار السنوي.",
+      "internal_notes_en": "Staff Guidance: Reconcile Form 41 credits claimed by the taxpayer against the central withholding database before approving tax credits in the annual assessment.",
+      "reference_ar": "المواد (59) و(60) و(66) من قانون الضريبة على الدخل رقم 91 لسنة 2005",
+      "reference_en": "Articles (59), (60) & (66) of Income Tax Law No. 91 of 2005",
+      "effective_date": "2018-05-01",
+      "related_questions_ar": [
+        "ما هي مواعيد تقديم الإقرار الضريبي السنوي لضريبة الدخل للأفراد والشركات؟",
+        "ما هي ضوابط الانضمام لمنظومة الفاتورة الإلكترونية وأثرها على خصم التكاليف؟",
+        "ما هي إجراءات الفحص الضريبي الميداني والمكتبي؟"
+      ],
+      "related_questions_en": [
+        "What are the annual income tax return filing deadlines for individuals and corporations?",
+        "What are the requirements for joining the E-Invoicing system and its impact on cost deduction?",
+        "What are the standard procedures for desk and field tax audits?"
+      ]
+    },
+    {
+      "id": "law-internal-audit-sop",
+      "track": "internal",
+      "category": "audit_internal",
+      "base_frequency": 33,
+      "question_ar": "ما هي إجراءات الفحص الضريبي الميداني والمكتبي وإخطار الممول بالنماذج؟",
+      "question_en": "What are the standard procedures for desk and field tax audits and issuing assessment notices?",
+      "keywords_ar": [
+        "فحص",
+        "ميداني",
+        "مكتبي",
+        "مأمور",
+        "إخطار",
+        "نموذج 19",
+        "عينة",
+        "أدلة إثبات",
+        "إجراءات الفحص"
+      ],
+      "keywords_en": [
+        "audit",
+        "inspection",
+        "field audit",
+        "desk audit",
+        "notice",
+        "form 19",
+        "sop",
+        "examination"
+      ],
+      "answer_ar": "يبدأ الفحص بإخطار الممول إلكترونياً أو بخطاب موصى عليه بعلم الوصول قبل موعد الفحص بعشرة أيام على الأقل متضمناً السنوات محل الفحص والمستندات المطلوبة. يجب على الفاحص إثبات محاضر المناقشة والاطلاع، والاعتماد على الدفاتر والسجلات المنتظمة والفواتير الإلكترونية، وعدم اللجوء للتقدير إلا عند توافر أسباب جدية لإهدار الدفاتر، ثم إصدار نموذج الربط والإخطار الرسمي.",
+      "answer_en": "An audit begins by notifying the taxpayer electronically or via registered mail at least 10 days prior to the examination date, specifying the tax years and required records. Examiners must document review minutes, rely on regular books and e-invoices, resort to estimation only when justified grounds exist to disregard records, and issue formal assessment notices.",
+      "internal_notes_ar": "ضوابط داخلية إلزامية: الالتزام بفترة تقادم 5 سنوات (أو 6 سنوات في حالات التهرب)، وإرفاق تقرير المراجعة الفنية قبل اعتماد نموذج الإخطار من رئيس المأمورية.",
+      "internal_notes_en": "Mandatory Internal Control: Enforce the 5-year statute of limitations (6 years for evasion) and attach the technical review sheet before obtaining Head of Office sign-off on the assessment notice.",
+      "reference_ar": "المواد (41) و(42) و(44) من قانون الإجراءات الضريبية الموحد رقم 206 لسنة 2020",
+      "reference_en": "Articles (41), (42) & (44) of Unified Tax Procedures Law No. 206 of 2020",
+      "effective_date": "2020-10-20",
+      "related_questions_ar": [
+        "ما هي ضوابط إهدار الدفاتر واللجوء للتقدير الجزافي أثناء الفحص؟",
+        "ما هي إجراءات التظلم والطعن على تقديرات المصلحة؟",
+        "ما هي ضوابط الانضمام لمنظومة الفاتورة الإلكترونية وأثرها على خصم التكاليف؟"
+      ],
+      "related_questions_en": [
+        "What are the criteria for disregarding taxpayer books during an audit?",
+        "What are the procedures for objecting to and appealing tax assessments?",
+        "What are the requirements for joining the E-Invoicing system and its impact on cost deduction?"
+      ]
+    },
+    {
+      "id": "law-internal-disregard-books",
+      "track": "internal",
+      "category": "audit_internal",
+      "base_frequency": 26,
+      "question_ar": "ما هي ضوابط إهدار الدفاتر واللجوء للتقدير أثناء الفحص الضريبي؟",
+      "question_en": "What are the criteria for disregarding taxpayer books during a tax audit?",
+      "keywords_ar": [
+        "إهدار الدفاتر",
+        "الدفاتر",
+        "تقدير",
+        "عبء الإثبات",
+        "فروق جوهرية",
+        "فحص",
+        "دفاتر منتظمة"
+      ],
+      "keywords_en": [
+        "disregard books",
+        "books and records",
+        "estimation",
+        "burden of proof",
+        "discrepancies"
+      ],
+      "answer_ar": "يقع عبء إثبات عدم أمانة الدفاتر على مصلحة الضرائب. ولا يجوز للمأمور الفاحص إهدار الدفاتر والسجلات المنتظمة إلا إذا ثبت بمستندات وأدلة مادية وجود أخطاء جوهرية متكررة أو إغفال إيرادات أو فواتير جوهرية تؤدي إلى عدم إمكانية تحديد صافي الربح الحقيقي، مع تسبيب ذلك تفصيلاً في مذكرة الفحص.",
+      "answer_en": "The burden of proving that accounting books are unreliable rests on the Tax Authority. Examiners may only disregard regular books and records when substantiated by material evidence of repeated fundamental errors or omitted revenues/invoices that prevent determining true net profit, with full written justification in the audit memo.",
+      "internal_notes_ar": "توجيه للمأمور: التفاوت البسيط أو الأخطاء الشكلية غير المؤثرة على النتيجة لا تبرر إهدار الدفاتر كلياً؛ يُكتفى بتعديل البند المخالف فقط.",
+      "internal_notes_en": "Staff Guidance: Minor variances or formal clerical errors that do not distort the bottom line do not justify full rejection of books; adjust only the specific non-compliant item.",
+      "reference_ar": "المادة (90) من قانون الضريبة على الدخل رقم 91 لسنة 2005 والمادة (45) من القانون 206 لسنة 2020",
+      "reference_en": "Article (90) of Income Tax Law No. 91 of 2005 & Article (45) of Law No. 206 of 2020",
+      "effective_date": "2020-10-20",
+      "related_questions_ar": [
+        "ما هي إجراءات الفحص الضريبي الميداني والمكتبي وإخطار الممول بالنماذج؟",
+        "ما هي إجراءات التظلم والطعن على تقديرات المصلحة؟",
+        "ما هي ضوابط فحص المعاملات مع الأطراف المرتبطة (التسعير التحويلي)؟"
+      ],
+      "related_questions_en": [
+        "What are the standard procedures for desk and field tax audits and issuing assessment notices?",
+        "What are the procedures for objecting to and appealing tax assessments?",
+        "What are the audit rules for related-party transactions (Transfer Pricing)?"
+      ]
+    },
+    {
+      "id": "law-internal-appeals",
+      "track": "internal",
+      "category": "audit_internal",
+      "base_frequency": 28,
+      "question_ar": "ما هي إجراءات التظلم والطعن على تقديرات المصلحة ومواعيد اللجان الداخلية ولجان الطعن؟",
+      "question_en": "What are the procedures and timelines for internal committees and tax appeal committees?",
+      "keywords_ar": [
+        "طعن",
+        "تظلم",
+        "لجنة داخلية",
+        "لجنة الطعن",
+        "30 يوم",
+        "60 يوم",
+        "اعتراض"
+      ],
+      "keywords_en": [
+        "appeal",
+        "objection",
+        "internal committee",
+        "appeal committee",
+        "30 days",
+        "60 days",
+        "dispute"
+      ],
+      "answer_ar": "يحق للممول الاعتراض كتابياً على إخطار الربط الضريبي خلال 30 يوماً من تاريخ تسلم الإخطار، ويُحال النزاع أولاً إلى اللجنة الداخلية بالمأمورية لمحاولة التسوية خلال 60 يوماً. وفي حال عدم الاتفاق، تحيل المأمورية الملف إلى لجنة الطعن المختصة خلال 30 يوماً، مع جواز طلب إنهاء المنازعات إذا كان النص سارياً.",
+      "answer_en": "Taxpayers may submit a written objection against an assessment notice within 30 days of receipt. The dispute is first reviewed by the Internal Committee within 60 days to seek settlement. If unresolved, the office must refer the file to the competent Appeal Committee within 30 days.",
+      "internal_notes_ar": "إجراء داخلي: يجب قيد الطعن فور وروده بسجل الطعون الإلكتروني، وحصر نقاط الاتفاق في محضر اللجنة الداخلية ليصبح الربط واجب الأداء في الجزء المتفق عليه فقط.",
+      "internal_notes_en": "Internal Procedure: Log objections immediately in the electronic appeals register and separate agreed items in the Internal Committee minutes so undisputed portions become immediately enforceable.",
+      "reference_ar": "المواد (55) إلى (62) من قانون الإجراءات الضريبية الموحد رقم 206 لسنة 2020",
+      "reference_en": "Articles (55) to (62) of Unified Tax Procedures Law No. 206 of 2020",
+      "effective_date": "2020-10-20",
+      "related_questions_ar": [
+        "ما هي إجراءات الفحص الضريبي الميداني والمكتبي وإخطار الممول بالنماذج؟",
+        "ما هي ضوابط إهدار الدفاتر واللجوء للتقدير أثناء الفحص الضريبي؟",
+        "ما هي غرامة التأخير في تقديم الإقرار الضريبي؟"
+      ],
+      "related_questions_en": [
+        "What are the standard procedures for desk and field tax audits and issuing assessment notices?",
+        "What are the criteria for disregarding taxpayer books during a tax audit?",
+        "What is the penalty for late filing of a tax return?"
+      ]
+    },
+    {
+      "id": "law-internal-transfer-pricing",
+      "track": "internal",
+      "category": "audit_internal",
+      "base_frequency": 17,
+      "question_ar": "ما هي ضوابط فحص المعاملات مع الأطراف المرتبطة (التسعير التحويلي)؟",
+      "question_en": "What are the audit rules for related-party transactions (Transfer Pricing)?",
+      "keywords_ar": [
+        "تسعير تحويلي",
+        "أطراف مرتبطة",
+        "السعر المحايد",
+        "الملف المحلي",
+        "الملف الرئيسي",
+        "تقرير الدول"
+      ],
+      "keywords_en": [
+        "transfer pricing",
+        "related party",
+        "arm's length",
+        "local file",
+        "master file",
+        "cbcr"
+      ],
+      "answer_ar": "يجب تسعير المعاملات التجارية والمالية بين الأشخاص المرتبطين وفقاً لمبدأ السعر المحايد. وتلتزم الشركات التي تتجاوز معاملاتها مع أطراف مرتبطة الحد القانوني بإعداد وتقديم الملف المحلي والملف الرئيسي؛ وضمن حزمة التسهيلات الضريبية الأولى تم رفع حد الالتزام بإعداد دراسة التسعير التحويلي من 15 مليون جنيه إلى 30 مليون جنيه سنوياً (بدلاً من الحد الأسبق البالغ 8 ملايين جنيه).",
+      "answer_en": "Commercial and financial transactions between related parties must follow the arm's-length principle. Under the First Tax Facilitation Package, the annual threshold requiring related-party Transfer Pricing study (Local File & Master File) was raised from EGP 15 million to EGP 30 million (superseding the earlier EGP 8 million statutory floor).",
+      "internal_notes_ar": "توجيه للمأمور: عند فحص المعاملات مع الأطراف المرتبطة، يُراعى التحديث الوارد بالدليل الإرشادي لحزمة التيسيرات برفع حد إعداد دراسة التسعير التحويلي إلى 30 مليون جنيه سنوياً بدلاً من 15 مليوناً، مع الالتزام بغرامة المادة (13) من القانون 206 لسنة 2020 عند عدم تقديم الملفات رغم تجاوز الحد المقرر.",
+      "internal_notes_en": "Staff Guidance: Apply the updated EGP 30 million annual related-party study threshold under the First Tax Facilitation Guidebook; if exceeded without filing, apply Article (13) penalties of Law 206/2020 and escalate to the Central Transfer Pricing Unit.",
+      "reference_ar": "الدليل التعريفي لحزمة الحوافز والتسهيلات الضريبية (ص41) والمادتان (12) و(13) من القانون 206 لسنة 2020",
+      "reference_en": "First Tax Facilitation Guidebook (p. 41) & Articles (12)–(13) of Law No. 206 of 2020",
+      "reference_url": "https://eta.gov.eg/sites/default/files/2025-02/the_tax_incentives_and_facilitation_guide.v1.pdf",
+      "effective_date": "2025-02-13",
+      "related_questions_ar": [
+        "ما هي إجراءات الفحص الضريبي الميداني والمكتبي وإخطار الممول بالنماذج؟",
+        "ما هي ضوابط إهدار الدفاتر واللجوء للتقدير أثناء الفحص الضريبي؟",
+        "ما هي مواعيد تقديم الإقرار الضريبي السنوي لضريبة الدخل للأفراد والشركات؟"
+      ],
+      "related_questions_en": [
+        "What are the standard procedures for desk and field tax audits and issuing assessment notices?",
+        "What are the criteria for disregarding taxpayer books during a tax audit?",
+        "What are the annual income tax return filing deadlines for individuals and corporations?"
+      ]
+    },
+    {
+      "id": "law-cessation-suspension",
+      "track": "external",
+      "category": "procedures",
+      "base_frequency": 22,
+      "question_ar": "ما هي إجراءات إيقاف الملف الضريبي مؤقتاً أو نهائياً عند التوقف عن النشاط؟",
+      "question_en": "What are the procedures for temporary or permanent tax file suspension upon ceasing activity?",
+      "keywords_ar": [
+        "إيقاف النشاط",
+        "توقف",
+        "غلق الملف",
+        "تصفية",
+        "إخطار التوقف",
+        "30 يوم",
+        "إيقاف مؤقت"
+      ],
+      "keywords_en": [
+        "suspend",
+        "suspension",
+        "cease",
+        "closure",
+        "close tax file",
+        "stop activity",
+        "liquidation"
+      ],
+      "answer_ar": "يجب على الممول إخطار المأمورية المختصة خلال 30 يوماً من تاريخ التوقف الكلي أو الجزئي أو التنازل عن المنشأة، مع تقديم إقرار ضريبي عن الفترة حتى تاريخ التوقف خلال 60 يوماً من تاريخ التوقف مرفقاً بالمستندات المؤيدة (مثل محو السجل التجاري أو إنهاء عقد الإيجار) لتجنب احتساب غرامات عن فترات تالية.",
+      "answer_en": "Taxpayers must notify the competent tax office within 30 days of total or partial cessation or business transfer, and submit a final return covering the period up to the cessation date within 60 days—supported by documentary proof (such as commercial registry cancellation or lease termination)—to avoid ongoing filing penalties.",
+      "reference_ar": "المادة (29) والمادة (31) من قانون الإجراءات الضريبية الموحد رقم 206 لسنة 2020 والمادة (79) من القانون 91 لسنة 2005",
+      "reference_en": "Articles (29) & (31) of Unified Tax Procedures Law No. 206 of 2020 & Article (79) of Law No. 91 of 2005",
+      "effective_date": "2020-10-20",
+      "related_questions_ar": [
+        "ما هي غرامة التأخير في تقديم الإقرار الضريبي؟",
+        "ما هي مواعيد تقديم الإقرار الضريبي السنوي لضريبة الدخل للأفراد والشركات؟",
+        "كيف يستفيد أصحاب المشروعات الصغيرة من المعاملة الضريبية المبسطة؟"
+      ],
+      "related_questions_en": [
+        "What is the penalty for late filing of a tax return?",
+        "What are the annual income tax return filing deadlines for individuals and corporations?",
+        "How do micro and small enterprises benefit from the simplified tax regime?"
+      ]
+    },
+    {
+      "id": "law-2025-sme-20m",
+      "track": "both",
+      "category": "facilitation_2025",
+      "featured_welcome": true,
+      "base_frequency": 46,
+      "question_ar": "ما هي مميزات النظام الضريبي المبسط للمشروعات حتى 20 مليون جنيه (قانون 6 لسنة 2025)؟",
+      "question_en": "What are the benefits of the simplified tax regime up to EGP 20M under Law 6 of 2025?",
+      "keywords_ar": [
+        "20 مليون",
+        "قانون 6",
+        "2025",
+        "2026",
+        "تيسيرات ضريبية",
+        "نظام مبسط",
+        "المبسطة",
+        "شرائح",
+        "نسب",
+        "قطعية",
+        "0.4%",
+        "1.5%",
+        "عفا الله عما سلف",
+        "حزمة التيسيرات"
+      ],
+      "keywords_en": [
+        "20 million",
+        "law 6",
+        "2025",
+        "2026",
+        "facilitation",
+        "simplified regime",
+        "brackets",
+        "rates",
+        "0.4%",
+        "1.5%",
+        "turnover"
+      ],
+      "answer_ar": "يُطبَّق نظام ضريبي مبسط ومتكامل على الأنشطة التي لا يتجاوز رقم أعمالها السنوي 20 مليون جنيه بنسبة ضريبية قطعية مخفضة من رقم الأعمال (0.4% أقل من 500 ألف، 0.5% حتى مليوني جنيه، 0.75% حتى 3 ملايين، 1% حتى 10 ملايين، 1.5% حتى 20 مليون جنيه)، مع الاستمرار الإلزامي بالنظام لمدة 5 سنوات متصلة، ومهلة سماح استثنائية لمرة واحدة بنسبة 20% إذا زاد رقم الأعمال حتى 24 مليون جنيه (المادة 10). كما تُعفى المشروعات المنضمة من ضريبة الدمغة ورسوم التوثيق وتوزيعات الأرباح والأرباح الرأسمالية، ولا يسري عليها نظام الخصم والتحصيل تحت حساب الضريبة (المادة 11)، وتقدم إقرارات القيمة المضافة ربع سنوياً بدلاً من شهرياً، وتسوية مرتبات سنوية فقط، ولا تخضع للفحص إلا بعد 5 سنوات من الانضمام (المادة 12)، ويُلغي تطبيق المواد الضريبية (85–87 و93–99) من القانون 152 لسنة 2020 (المادة 15).",
+      "answer_en": "Businesses with annual turnover up to EGP 20 million qualify for a unified turnover tax (0.4% <500K, 0.5% up to 2M, 0.75% up to 3M, 1% up to 10M, 1.5% up to 20M) with a 5-year commitment (Art. 5) and a one-time 20% turnover tolerance up to EGP 24 million (Art. 10). Beneficiaries enjoy exemptions from stamp duty, notarization fees, dividends tax, capital gains tax, and withholding tax deduction under Art. 11, file quarterly VAT returns and annual payroll settlement only, are exempt from tax audit for 5 years from joining (Art. 12), and supersede SME Law 152/2020 Arts. 85–87 & 93–99 (Art. 15).",
+      "internal_notes_ar": "توجيه لموظف خدمة المستثمرين: مراجعة استيفاء نموذج الانضمام الإلكتروني (قرار 420 لسنة 2025)، والتحقق من عدم تقسيم النشاط، وعدم تطبيق الخصم والتحصيل تحت حساب الضريبة على المشروعات الخاضعة للقانون 6 لسنة 2025 وفق التعليمات التنفيذية رقم 25 لسنة 2025، مع الالتزام بعدم الفحص لمدة 5 سنوات من تاريخ الانضمام متى التزم الممول بالمنظومات الإلكترونية.",
+      "internal_notes_en": "Staff Guidance: Confirm electronic opt-in compliance (Decree 420/2025), prevent artificial business splitting, enforce exemption from withholding deduction under Art. 11 & Executive Instructions 25/2025, and honor the 5-year audit holiday for compliant registrants.",
+      "reference_ar": "القانون رقم 6 لسنة 2025 (المواد 1 إلى 16) والتعليمات التنفيذية رقم 25 لسنة 2025 بشأن النظام الضريبي المبسط حتى 20 مليون جنيه",
+      "reference_en": "Law No. 6 of 2025 (Arts. 1–16) & Executive Instructions No. 25 of 2025 on the EGP 20M Simplified Tax Regime",
+      "reference_url": "https://www.eta.gov.eg/sites/default/files/2025-02/law_no.6.of_.2025.pdf",
+      "effective_date": "2025-03-01",
+      "conditions_ar": [
+        "ألا يتجاوز حجم الأعمال السنوي للمشروع 20 مليون جنيه مصري.",
+        "الالتزام بالانضمام لمنظومتي الفاتورة الإلكترونية أو الإيصال الإلكتروني وتقديم الإقرارات في مواعيدها."
+      ],
+      "conditions_en": [
+        "Annual business turnover must not exceed EGP 20 million.",
+        "Mandatory onboarding to E-Invoicing/E-Receipt and timely filing of electronic returns."
+      ],
+      "documents_ar": [
+        "طلب الانضمام للنظام الضريبي المبسط إلكترونياً عبر بوابة المصلحة.",
+        "بيانات النشاط والسجل التجاري أو مستند مزاولة المهنة (دون إرسال الرقم القومي أو الضريبي هنا)."
+      ],
+      "documents_en": [
+        "Electronic application to opt into the simplified SME regime via the Tax Authority portal.",
+        "Commercial registry or professional practice license details."
+      ],
+      "steps_ar": [
+        "التحقق من أن حجم الأعمال السنوي لا يتخطى 20 مليون جنيه.",
+        "التسجيل على البوابة الإلكترونية للمصلحة وتقديم طلب الاستفادة من القانون 6 لسنة 2025.",
+        "الالتزام بإصدار الفواتير أو الإيصالات الإلكترونية وسداد الضريبة النسبية المبسطة وفق الشريحة."
+      ],
+      "steps_en": [
+        "Verify that annual turnover does not exceed EGP 20 million.",
+        "Submit an opt-in request on the Tax Authority portal under Law 6 of 2025.",
+        "Issue electronic invoices/receipts and remit the simplified turnover-based tax."
+      ],
+      "guidance_route_ar": "المسار الموصى به: إذا كان نشاطك منشأة فردية أو شركة صغيرة أو مهنة حرة بحجم أعمال أقل من 20 مليون جنيه، اتجه مباشرةً إلى مسار النظام الضريبي المبسط (قانون 6 لسنة 2025) عبر البوابة الموحدة أو مركز خدمات المستثمرين.",
+      "guidance_route_en": "Recommended Route: For sole proprietorships, SMEs, or freelancers under EGP 20M turnover, follow the Simplified Tax Regime track (Law 6/2025) via the unified portal or Investor Service Center.",
+      "related_questions_ar": [
+        "ما هي شروط تسوية المنازعات وتقديم الإقرارات المعدلة وفق قانون 5 لسنة 2025؟",
+        "ما هو الحد الأقصى لغرامات ومقابل التأخير وفق قانون 7 لسنة 2025؟",
+        "ما هي تيسيرات رد ضريبة القيمة المضافة والمقاصة المركزية لعام 2026؟"
+      ],
+      "related_questions_en": [
+        "What are the dispute settlement and penalty-free amended return rules under Law 5 of 2025?",
+        "What is the 100% cap on late-payment interest under Law 7 of 2025?",
+        "What are the 2026 VAT refund and central clearing facilitation measures?"
+      ]
+    },
+    {
+      "id": "law-2025-dispute-amnesty",
+      "track": "both",
+      "category": "facilitation_2025",
+      "featured_welcome": true,
+      "base_frequency": 44,
+      "question_ar": "ما هي شروط تسوية المنازعات وتقديم الإقرارات المعدلة وفق قانون 5 لسنة 2025؟",
+      "question_en": "What are the dispute settlement and penalty-free amended return rules under Law 5 of 2025?",
+      "keywords_ar": [
+        "تسوية المنازعات",
+        "قانون 5",
+        "2025",
+        "إقرار معدل",
+        "بدون غرامة",
+        "تيسيرات",
+        "2020",
+        "2023",
+        "التصالح",
+        "مهلة"
+      ],
+      "keywords_en": [
+        "dispute settlement",
+        "law 5",
+        "2025",
+        "amended return",
+        "without penalty",
+        "facilitation",
+        "deadline"
+      ],
+      "answer_ar": "نظم القانون رقم 5 لسنة 2025 تسوية أوضاع الممولين (دون حالات التهرب الضريبي): 1) إعفاء غير المسجلين ضريبياً واعتبار تاريخ بدئهم 13 فبراير 2025 (المادة 2). 2) تقديم إقرارات أصلية أو معدلة عن الفترات من 2020 حتى ما قبل 13 فبراير 2025 بدون عقوبات (المادة 3). 3) تسوية المنازعات التقديرية قبل 2020 مقابل سداد 30% من الضريبة المتنازع عليها إذا قُدم إقرار، أو 40% فوق آخر ربط نهائي في حالات عدم تقديم إقرار أو إقرار الخسارة/الصفري، مع تقسيط على 4 أقساط ربع سنوية بنسبة 25% خلال عام بدون فوائد (المادة 4). 4) في حالات الدفاتر المنتظمة قبل 2020، التجاوز بنسبة 100% عن مقابل التأخير والضريبة الإضافية عند سداد كامل أصل الضريبة خلال 3 أشهر (المادة 5). 5) التصرفات العقارية والأوراق المالية غير المقيدة للأشخاص الطبيعيين خلال آخر 5 سنوات مع الإعفاء 100% من مقابل التأخير عند السداد خلال 6 أشهر وعدم جواز المحاسبة لما قبل 5 سنوات (المادة 7). تم تقديم الطلبات إلكترونياً عبر نموذج (1) ونموذج (2) تيسيرات وفق قرار رئيس المصلحة 90 لسنة 2025 ومُدّت المهلة بقرار وزير المالية 167 لسنة 2025 حتى 12 أغسطس 2025.",
+      "answer_en": "Law No. 5 of 2025 (excluding tax evasion) provided: unregistered taxpayer amnesty with deemed start date 13 Feb 2025 (Art. 2); penalty-free 2020–pre-13 Feb 2025 original/amended returns (Art. 3); pre-2020 estimated dispute settlement at 30% of disputed tax (if return filed) or 40% above last final assessment (if no/nil/loss return), payable interest-free in 4 quarterly 25% installments over 1 year (Art. 4); 100% penalty waiver for regular-books pre-2020 disputes on paying 100% principal within 3 months (Art. 5); and natural persons' past-5-year real-estate/unlisted share disposals with 100% delay waiver within 6 months and prohibition on auditing >5 years (Art. 7). Applications were filed electronically via Forms 1 & 2 (ETA Decision 90/2025) and extended once by Finance Minister Decree 167/2025 until 12 August 2025.",
+      "internal_notes_ar": "توجيه لموظف خدمة المستثمرين: مراجعة التعليمات التنفيذية رقم 17 و25 لسنة 2025 باستبعاد حالات التهرب الضريبي، والتحقق من تقديم نموذج (1) تيسيرات لطلب تسوية النزاع أو نموذج (2) لطلب محاسبة التصرفات العقارية/الأوراق المالية غير المقيدة وفق قرار رئيس المصلحة 90 لسنة 2025، وعدم جواز استرداد أي مبالغ مسددة مسبقاً (المادة 8).",
+      "internal_notes_en": "Staff Guidance: Apply Executive Instructions 17 & 25 of 2025 excluding tax evasion cases, validate electronic Form 1 (dispute settlement) and Form 2 (real-estate/unlisted shares) under ETA Decision 90/2025, and enforce Article 8 (no refund of previously settled amounts).",
+      "reference_ar": "القانون رقم 5 لسنة 2025، قرار وزير المالية 167 لسنة 2025، قرار رئيس المصلحة 90 لسنة 2025، والتعليمات التنفيذية 17 و25 لسنة 2025",
+      "reference_en": "Law No. 5 of 2025, Ministerial Decree No. 167/2025, ETA Decision No. 90/2025 & Executive Instructions No. 17 & 25/2025",
+      "reference_url": "https://www.eta.gov.eg/sites/default/files/2025-02/law_no.5.of_.2025.pdf",
+      "effective_date": "2025-02-13",
+      "deadline_expiry_date": "2025-08-12",
+      "deadline_alert_ar": "تنبيه انتهاء المهلة: انتهت المهلة الأصلية لقانون 5 لسنة 2025 كما انتهى المد الوحيد المقرر بقرار وزير المالية رقم 167 لسنة 2025 في 12 أغسطس 2025.",
+      "deadline_alert_en": "Deadline Expiry Alert: The original window under Law No. 5 of 2025 and its 3-month extension under Finance Minister Decree No. 167 of 2025 expired on August 12, 2025.",
+      "alternative_ar": "البديل المتاح حالياً: يمكنك الاستفادة من تجديد العمل بقانون إنهاء المنازعات الضريبية بموجب القانون رقم 152 لسنة 2026، بالإضافة إلى تطبيق سقف 100% لمقابل التأخير والضريبة الإضافية وفق القانون رقم 7 لسنة 2025 عند تسوية أصل الضريبة.",
+      "alternative_en": "Available Alternative: You can apply under the renewed Tax Dispute Resolution Law No. 152 of 2026, alongside the 100% cap on delay interest and additional tax under Law No. 7 of 2025 upon settling principal tax.",
+      "conditions_ar": [
+        "سداد أصل الضريبة المستحقة عن الإقرارات الأصلية أو المعدلة للفترات 2020–2023.",
+        "تقديم طلب التسوية عن المنازعات السابقة على 2020 وفق النسب المقررة قانوناً."
+      ],
+      "conditions_en": [
+        "Full settlement of principal tax due on original or amended returns for 2020–2023.",
+        "Submitting a formal settlement request for pre-2020 disputes at statutory rates."
+      ],
+      "documents_ar": [
+        "الإقرارات المعدلة أو الأصلية الإلكترونية عن السنوات المعنية.",
+        "ما يفيد سداد أصل الضريبة وطلب تسوية المنازعة الإلكترونية."
+      ],
+      "documents_en": [
+        "Electronic original or amended returns for the relevant tax years.",
+        "Proof of principal tax payment and electronic dispute settlement application."
+      ],
+      "steps_ar": [
+        "حصر الفترات الضريبية المتنازع عليها أو التي تتطلب تعديل الإقرار.",
+        "تقديم طلب التسوية عبر البوابة الإلكترونية وسداد أصل الضريبة أو النسبة المقررة.",
+        "متابعة إخطار إغلاق النزاع لدى اللجنة المختصة بالمأمورية."
+      ],
+      "steps_en": [
+        "Identify disputed tax periods or years requiring amended returns.",
+        "Submit the settlement application online and pay the principal tax or prescribed percentage.",
+        "Track dispute closure notice with the competent tax office committee."
+      ],
+      "guidance_route_ar": "المسار الموصى به: إذا كان لديك ملف متنازع عليه قبل 2020 أو إقرارات بها فروق عن 2020–2023، راجع مركز خدمات المستثمرين أو المأمورية المختصة للتحقق من سريان أي مد للمهلة قبل التقديم.",
+      "guidance_route_en": "Recommended Route: If you have pre-2020 disputes or 2020–2023 return discrepancies, consult the Investor Service Center or competent tax office to confirm any active deadline extensions.",
+      "related_questions_ar": [
+        "ما هي مميزات النظام الضريبي المبسط للمشروعات حتى 20 مليون جنيه (قانون 6 لسنة 2025)؟",
+        "ما هو الحد الأقصى لغرامات ومقابل التأخير وفق قانون 7 لسنة 2025؟",
+        "ما هي إجراءات التظلم والطعن على تقديرات المصلحة ومواعيد اللجان الداخلية ولجان الطعن؟"
+      ],
+      "related_questions_en": [
+        "What are the benefits of the simplified tax regime up to EGP 20M under Law 6 of 2025?",
+        "What is the 100% cap on late-payment interest under Law 7 of 2025?",
+        "What are the procedures and timelines for internal committees and tax appeal committees?"
+      ]
+    },
+    {
+      "id": "law-2025-penalty-cap",
+      "track": "both",
+      "category": "facilitation_2025",
+      "featured_welcome": true,
+      "base_frequency": 39,
+      "question_ar": "ما هو الحد الأقصى لغرامات ومقابل التأخير وفق قانون 7 لسنة 2025؟",
+      "question_en": "What is the 100% cap on late-payment interest under Law 7 of 2025?",
+      "keywords_ar": [
+        "حد أقصى",
+        "مقابل التأخير",
+        "الضريبة الإضافية",
+        "100%",
+        "قانون 7",
+        "2025",
+        "أصل الضريبة",
+        "تعديلات"
+      ],
+      "keywords_en": [
+        "cap",
+        "100%",
+        "late payment interest",
+        "additional tax",
+        "law 7",
+        "2025",
+        "principal tax"
+      ],
+      "answer_ar": "أضاف القانون رقم 7 لسنة 2025 المواد (45 مكرراً) و(75 مكرراً) و(75 مكرراً 1) لقانون الإجراءات الضريبية الموحد 206 لسنة 2020: 1) وضع سقف أقصى 100% من أصل الضريبة لمقابل التأخير والضريبة الإضافية مهما طالت مدة الفحص أو النزاع (المادة 45 مكرراً). 2) إتاحة التصالح في المخالفات الشكلية غير المرتبطة بمستحقات ضريبية (مثل عدم تقديم الإقرار الصفري في الميعاد) مقابل مبالغ تصالح مقطوعة ومخفضة (المادة 75 مكرراً). 3) إتاحة التصالح في جرائم عدم الالتزام بآليات الخصم والتحصيل تحت حساب الضريبة المنصوص عليها بالمادة (135) مقابل سداد تعويض يعادل 12.5% من المبالغ التي لم يتم استقطاعها أو توريدها (المادة 75 مكرراً 1).",
+      "answer_en": "Law No. 7 of 2025 added Articles 45 bis, 75 bis, and 75 bis 1 to Law No. 206 of 2020: (1) capping cumulative delay interest and additional tax at 100% of original principal tax (Art. 45 bis); (2) enabling fixed reduced reconciliation amounts for formal non-tax-due violations such as late nil-returns (Art. 75 bis); and (3) permitting reconciliation for Art. 135 withholding/collection failures against 12.5% compensation of unwithheld or unremitted amounts (Art. 75 bis 1).",
+      "internal_notes_ar": "توجيه لموظف خدمة المستثمرين: عند احتساب المديونيات المتراكمة، يجب تطبيق سقف 100% آلياً على مقابل التأخير والضريبة الإضافية بالمطابقة مع حاسبة المتأخرات المحدثة.",
+      "internal_notes_en": "Staff Guidance: When calculating legacy arrears, enforce the 100% statutory ceiling on delay interest/additional tax in alignment with the updated arrears calculator.",
+      "reference_ar": "القانون رقم 7 لسنة 2025 بتعديل بعض أحكام قانون الإجراءات الضريبية الموحد رقم 206 لسنة 2020",
+      "reference_en": "Law No. 7 of 2025 Amending Unified Tax Procedures Law No. 206 of 2020",
+      "reference_url": "https://www.eta.gov.eg/sites/default/files/2025-02/law_no.7.of_.2025.pdf",
+      "effective_date": "2025-02-13",
+      "conditions_ar": [
+        "سداد أصل الضريبة المستحقة لتطبيق سقف 100% على مقابل التأخير والضريبة الإضافية.",
+        "في حالات التصالح عن الإقرار الصفري أو الشكلي، يشترط تقديم الطلب قبل صدور حكم بات."
+      ],
+      "conditions_en": [
+        "Settlement of principal tax due to enforce the 100% cap on delay interest/additional tax.",
+        "For formal/nil-return reconciliation, applications must precede a final court ruling."
+      ],
+      "steps_ar": [
+        "مراجعة كشف حساب المديونية على البوابة الموحدة والتحقق من فصل أصل الضريبة عن مقابل التأخير.",
+        "طلب تسوية المديونية أو التصالح وفق السقف القانوني (بحد أقصى 100% من الأصل)."
+      ],
+      "steps_en": [
+        "Review the tax ledger on the unified portal separating principal tax from delay interest.",
+        "Request arrears settlement or reconciliation applying the 100% statutory cap."
+      ],
+      "guidance_route_ar": "المسار الموصى به: للممولين أصحاب المديونيات المتراكمة، راجع قسم التحصيل والحسابات الجارية بالمأمورية لتطبيق سقف 100% على مقابل التأخير.",
+      "guidance_route_en": "Recommended Route: For taxpayers with accumulated arrears, coordinate with the tax office collections unit to apply the 100% ceiling on delay interest.",
+      "related_questions_ar": [
+        "ما هي غرامة التأخير في تقديم الإقرار الضريبي؟",
+        "ما هي شروط تسوية المنازعات وتقديم الإقرارات المعدلة وفق قانون 5 لسنة 2025؟",
+        "ما هي تيسيرات رد ضريبة القيمة المضافة والمقاصة المركزية لعام 2026؟"
+      ],
+      "related_questions_en": [
+        "What is the penalty for late filing of a tax return?",
+        "What are the dispute settlement and penalty-free amended return rules under Law 5 of 2025?",
+        "What are the 2026 VAT refund and central clearing facilitation measures?"
+      ]
+    },
+    {
+      "id": "law-2026-vat-refund-e-clearing",
+      "track": "both",
+      "category": "facilitation_2025",
+      "featured_welcome": true,
+      "base_frequency": 37,
+      "question_ar": "ما هي تيسيرات رد ضريبة القيمة المضافة والمقاصة المركزية لعام 2026؟",
+      "question_en": "What are the 2026 VAT refund and central clearing facilitation measures?",
+      "keywords_ar": [
+        "2026",
+        "رد الضريبة",
+        "القيمة المضافة",
+        "المقاصة المركزية",
+        "الحزمة الثانية",
+        "تيسيرات",
+        "سداد إلكتروني"
+      ],
+      "keywords_en": [
+        "2026",
+        "vat refund",
+        "central clearing",
+        "offset",
+        "second package",
+        "facilitation"
+      ],
+      "answer_ar": "تشمل حزمة التيسيرات المطبقة خلال 2025–2026 تفعيل منظومة المقاصة المركزية الإلكترونية لخصم مستحقات الممولين الدائنة (مثل رصيد رد ضريبة القيمة المضافة) مباشرة مقابل مديونياتهم الضريبية أو لدى الجهات الحكومية الأخرى، مع تبسيط المستندات المطلوبة لرد الضريبة وتقليص المدة الزمنية للفحص والرد للشركات الملتزمة بالفاتورة الإلكترونية.",
+      "answer_en": "The 2025–2026 tax facilitation framework activates electronic central clearing—allowing taxpayers to offset approved tax credit balances (such as VAT refunds) directly against other tax or government liabilities—while streamlining refund documentation and shortening processing timelines for e-invoicing compliant businesses.",
+      "internal_notes_ar": "توجيه لموظف خدمة المستثمرين: التأكد من مطابقة فواتير المشتريات عبر منظومة الفاتورة الإلكترونية وإرفاق شهادة المحاسب القانوني قبل تحويل طلب الرد للمقاصة المركزية.",
+      "internal_notes_en": "Staff Guidance: Verify purchase invoices on the E-Invoicing portal and confirm the chartered accountant's certificate before routing refund claims to Central Clearing.",
+      "reference_ar": "قرارات تفعيل منظومة المقاصة المركزية وحزمة التيسيرات الضريبية (2025–2026) والمادة (30) من قانون 67 لسنة 2016",
+      "reference_en": "Central Clearing Directives & Tax Facilitation Package (2025–2026) and Article (30) of VAT Law No. 67 of 2016",
+      "reference_url": "https://portal.eta.gov.eg/ar/news/mwtmr-ljnt-aldrayb-waljmark-bghrft-altjart-alamrykyt",
+      "effective_date": "2026-01-01",
+      "deadline_alert_ar": "تنبيه مهلة: يُشترط لتقديم طلب رد ضريبة القيمة المضافة أن يتم خلال 5 سنوات من تاريخ استحقاق الرد القانوني وإلا سقط الحق في المطالبة.",
+      "deadline_alert_en": "Deadline Alert: VAT refund claims must be filed within 5 years from the statutory eligibility date to avoid prescription.",
+      "conditions_ar": [
+        "الالتزام الكامل بإصدار واستلام الفواتير عبر منظومة الفاتورة الإلكترونية.",
+        "وجود رصيد دائن حقيقي مستحق الرد وفق أحكام المادة (30) من قانون القيمة المضافة."
+      ],
+      "conditions_en": [
+        "Full compliance with issuing and receiving invoices via the E-Invoicing system.",
+        "Verified refundable VAT credit balance under Article (30) of the VAT Law."
+      ],
+      "documents_ar": [
+        "شهادة المحاسب القانوني بأحقية الرصيد المطلوب رده.",
+        "بيان إلكتروني بالفواتير الإلكترونية ومستندات التصدير أو التوريد للجهات المعفاة."
+      ],
+      "documents_en": [
+        "Chartered accountant certificate confirming the refundable VAT balance.",
+        "Electronic schedule of e-invoices and export/exempt supply documentation."
+      ],
+      "steps_ar": [
+        "تقديم طلب رد الضريبة أو طلب المقاصة المركزية عبر البوابة الإلكترونية.",
+        "رفع المستندات المؤيدة وشهادة المحاسب القانوني إلكترونياً.",
+        "إجراء الفحص المستندي والرد أو إجراء المقاصة مباشرة أمام الالتزامات الضريبية."
+      ],
+      "steps_en": [
+        "Submit the VAT refund or Central Clearing request via the electronic portal.",
+        "Upload supporting e-invoice records and the chartered accountant certificate.",
+        "Complete streamlined verification and execute refund or central offset."
+      ],
+      "guidance_route_ar": "المسار الموصى به: للشركات المصدرة أو ذات الأرصدة الدائنة المستمرة، استخدم مسار المقاصة المركزية لتسريع الاستفادة من السيولة دون انتظار دورة الصرف النقدي.",
+      "guidance_route_en": "Recommended Route: For exporters or companies with recurring credit balances, choose the Central Clearing track to immediately offset liabilities.",
+      "related_questions_ar": [
+        "ما هي مميزات النظام الضريبي المبسط للمشروعات حتى 20 مليون جنيه (قانون 6 لسنة 2025)؟",
+        "ما هي ضوابط الانضمام لمنظومة الفاتورة الإلكترونية وأثرها على خصم التكاليف؟",
+        "ما هي مواعيد تقديم إقرار ضريبة القيمة المضافة الشهري؟"
+      ],
+      "related_questions_en": [
+        "What are the benefits of the simplified tax regime up to EGP 20M under Law 6 of 2025?",
+        "What are the requirements for joining the E-Invoicing system and its impact on cost deduction?",
+        "What is the monthly VAT return filing deadline?"
+      ]
+    },
+    {
+      "id": "decree-420-2025",
+      "track": "both",
+      "category": "facilitation_2025",
+      "base_frequency": 25,
+      "question_ar": "ما هي إجراءات تطبيق النظام الضريبي المبسط وفق قرار وزير المالية رقم 420 لسنة 2025؟",
+      "question_en": "What are the implementation procedures for the simplified tax regime under Ministerial Decree No. 420 of 2025?",
+      "keywords_ar": [
+        "قرار 420",
+        "420 لسنة 2025",
+        "وزير المالية",
+        "النظام المبسط",
+        "نموذج 1/10",
+        "نموذج 1/11",
+        "نموذج 20",
+        "سجلات ودفاتر",
+        "قانون 6"
+      ],
+      "keywords_en": [
+        "decree 420",
+        "420 of 2025",
+        "minister of finance",
+        "simplified regime",
+        "form 1/10",
+        "form 1/11",
+        "form 20",
+        "simplified books"
+      ],
+      "answer_ar": "يحدد قرار وزير المالية رقم 420 لسنة 2025 الإجراءات التنفيذية والنماذج الرسمية للقانون رقم 6 لسنة 2025: 1) تقديم طلب الاستفادة إلكترونياً على الموقع عبر «النموذج (1/10) طلبات»، وتبدأ الاستفادة من اليوم التالي لتقديم الطلب. 2) تقديم طلب العدول عن النظام بعد 5 سنوات على الأقل عبر «النموذج (1/11) طلبات». 3) تقديم الإقرار الضريبي السنوي على «النموذج رقم (20) إقرارات». 4) الالتزام بالحد الأدنى من السجلات والدفاتر (إلكترونياً أو ورقياً): سجل الأصول الثابتة، سجل مخزون الخامات، دفتر يومية المبيعات، دفتر يومية المشتريات، دفتر ملخص الضريبة، والفاتورة أو الإيصال الإلكتروني.",
+      "answer_en": "Ministerial Decree No. 420 of 2025 specifies exact procedures and forms for Law No. 6 of 2025: (1) opt-in electronically via Request Form (1/10), effective from the day following submission; (2) opt-out after at least 5 years via Request Form (1/11); (3) file the annual income tax return on Return Form (20); and (4) keep minimal electronic or paper records: Fixed Assets Register, Raw Materials Inventory Register, Sales Daybook, Purchases Daybook, Tax Summary Book, plus E-Invoice/E-Receipt.",
+      "internal_notes_ar": "توجيه لموظف خدمة المستثمرين: مراجعة استخدام النموذج (1/10) طلبات للانضمام والنموذج (1/11) للعدول بعد 5 سنوات والنموذج (20) إقرارات، وقبول إمساك السجلات الخمسة ورقياً أو إلكترونياً.",
+      "internal_notes_en": "Staff Guidance: Verify Request Form (1/10) for opt-in, Form (1/11) for opt-out after 5 years, and Form (20) annual return; accept the 5 simplified registers in electronic or paper format.",
+      "reference_ar": "قرار وزير المالية رقم 420 لسنة 2025 بشأن إجراءات تطبيق النظام الضريبي المبسط",
+      "reference_en": "Minister of Finance Decree No. 420 of 2025 on Simplified Tax Regime Implementation Procedures",
+      "reference_url": "https://portal.eta.gov.eg/ar/news/qrar-wzyr-almalyt-rqm-420-lsnt-2025",
+      "effective_date": "2025-09-01",
+      "related_questions_ar": [
+        "ما هي مميزات النظام الضريبي المبسط للمشروعات حتى 20 مليون جنيه (قانون 6 لسنة 2025)؟",
+        "ما هي تيسيرات البطاقة الضريبية المؤقتة لمدة ثمانية أشهر؟",
+        "ما هي شروط القائمة البيضاء وكروت التميز الضريبي؟"
+      ],
+      "related_questions_en": [
+        "What are the benefits of the simplified tax regime up to EGP 20M under Law 6 of 2025?",
+        "What are the temporary 8-month tax card rules for investors?",
+        "What are the White List and Tax Excellence Card benefits?"
+      ]
+    },
+    {
+      "id": "law-152-2026-disputes",
+      "track": "both",
+      "category": "facilitation_2025",
+      "base_frequency": 30,
+      "question_ar": "ما هو القانون رقم 152 لسنة 2026 بتجديد العمل بقانون إنهاء المنازعات الضريبية؟",
+      "question_en": "What is Law No. 152 of 2026 renewing the Tax Dispute Resolution Law?",
+      "keywords_ar": [
+        "152 لسنة 2026",
+        "قانون 152",
+        "إنهاء المنازعات",
+        "تجديد",
+        "تسوية",
+        "لجان إنهاء المنازعات",
+        "2026"
+      ],
+      "keywords_en": [
+        "law 152",
+        "152 of 2026",
+        "dispute resolution",
+        "renewal",
+        "settlement",
+        "2026"
+      ],
+      "answer_ar": "صدر القانون رقم 152 لسنة 2026 (الجريدة الرسمية بتاريخ 28 يوليو 2026) لتجديد العمل بأحكام قانون إنهاء المنازعات الضريبية رقم 79 لسنة 2016 وتعديلاته حتى 31 ديسمبر 2026، بما يتيح للممولين والمستثمرين تقديم طلبات لإنهاء المنازعات القائمة أمام لجان الطعن أو المحاكم وفق الآلية القانونية المجددة، ويُعد البديل التشريعي الفعّال المتاح بعد انتهاء مهلة القانون 5 لسنة 2025.",
+      "answer_en": "Law No. 152 of 2026 (Official Gazette 28 July 2026, effective 29 July 2026) renews Tax Dispute Resolution Law No. 79 of 2016 and its amendments until December 31, 2026, enabling taxpayers and investors to apply to resolve pending disputes before appeal committees or courts—serving as the active statutory alternative after Law No. 5 of 2025 expired.",
+      "internal_notes_ar": "توجيه لموظف خدمة المستثمرين: عند مراجعة ممول انتهت مهلة استفادته من القانون 5 لسنة 2025 (12 أغسطس 2025)، يتم توجيهه فورياً للتقدم للجان إنهاء المنازعات وفق القانون 152 لسنة 2026 قبل انتهاء سريانه في 31 ديسمبر 2026.",
+      "internal_notes_en": "Staff Guidance: Direct taxpayers whose Law 5/2025 window expired (12 Aug 2025) to file before the Dispute Resolution Committees under Law 152/2026 prior to the December 31, 2026 statutory deadline.",
+      "reference_ar": "القانون رقم 152 لسنة 2026 بتجديد العمل بقانون إنهاء المنازعات الضريبية رقم 79 لسنة 2016",
+      "reference_en": "Law No. 152 of 2026 Renewing Tax Dispute Resolution Law No. 79 of 2016",
+      "reference_url": "https://eta.gov.eg/sites/default/files/2026-08/law.no_.152.of_.2026.pdf",
+      "effective_date": "2026-07-29",
+      "deadline_expiry_date": "2026-12-31",
+      "deadline_alert_ar": "تنبيه مهلة سارية: يسري تقديم طلبات إنهاء المنازعات الضريبية وفق القانون 152 لسنة 2026 حتى تاريخ 31 ديسمبر 2026.",
+      "deadline_alert_en": "Active Deadline Alert: Applications under the renewed Tax Dispute Resolution Law No. 152 of 2026 remain open until December 31, 2026.",
+      "steps_ar": [
+        "التحقق من وجود منازعة ضريبية قائمة منظورة أمام لجنة الطعن أو المحكمة.",
+        "تقديم طلب إنهاء المنازعة وفق النموذج المعتمد لدى المصلحة.",
+        "حضور جلسات لجنة إنهاء المنازعات وتوثيق الاتفاق النهائي."
+      ],
+      "steps_en": [
+        "Confirm an active tax dispute is pending before an Appeal Committee or court.",
+        "Submit a formal dispute resolution application via the Tax Authority.",
+        "Attend committee sessions and finalize the settlement agreement."
+      ],
+      "guidance_route_ar": "المسار الموصى به: للممولين الذين فاتتهم مهلة القانون 5 لسنة 2025 ولديهم نزاع منظور، اتجه إلى لجان إنهاء المنازعات وفق القانون 152 لسنة 2026.",
+      "guidance_route_en": "Recommended Route: For taxpayers who missed the Law 5/2025 window and have pending disputes, apply to the Dispute Resolution Committees under Law 152/2026.",
+      "related_questions_ar": [
+        "ما هي شروط تسوية المنازعات وتقديم الإقرارات المعدلة وفق قانون 5 لسنة 2025؟",
+        "ما هو الحد الأقصى لغرامات ومقابل التأخير وفق قانون 7 لسنة 2025؟",
+        "ما هي تعديلات قانون الإجراءات الضريبية الموحد بالقانون رقم 150 لسنة 2026؟"
+      ],
+      "related_questions_en": [
+        "What are the dispute settlement and penalty-free amended return rules under Law 5 of 2025?",
+        "What is the 100% cap on late-payment interest under Law 7 of 2025?",
+        "What is covered by Law No. 150 of 2026 amending Unified Tax Procedures?"
+      ]
+    },
+    {
+      "id": "law-148-2026",
+      "track": "both",
+      "category": "facilitation_2025",
+      "base_frequency": 20,
+      "question_ar": "ما هي تعديلات رسوم تنمية الموارد المالية للدولة وفق القانون رقم 148 لسنة 2026؟",
+      "question_en": "What are the amendments to State Resource Development Fees under Law No. 148 of 2026?",
+      "keywords_ar": [
+        "148 لسنة 2026",
+        "قانون 148",
+        "رسوم تنمية",
+        "مغادرة البلاد",
+        "الأسمنت",
+        "100 جنيه",
+        "35 جنيه",
+        "طن الأسمنت"
+      ],
+      "keywords_en": [
+        "law 148",
+        "148 of 2026",
+        "development fees",
+        "departure fee",
+        "cement",
+        "147/1984"
+      ],
+      "answer_ar": "عدّل القانون رقم 148 لسنة 2026 البندين (5) و(19) من المادة الأولى من قانون فرض رسم تنمية الموارد المالية للدولة رقم 147 لسنة 1984 (ساري من 29 يوليو 2026): 1) فرض رسم مغادرة البلاد بواقع 100 جنيه على كل فرد عند مغادرة أراضي الجمهورية، مع إعفاء سائقي سيارات الأجرة والنقل العامة وأطقم المركبات والشاحنات العابرة للحدود أثناء عملهم. 2) فرض رسم بواقع 35 جنيهاً على كل طن منتج من الأسمنت، تلتزم مصانع الأسمنت بتحصيله وتوريده إلى مصلحة الضرائب المصرية.",
+      "answer_en": "Law No. 148 of 2026 amends Items (5) and (19) of Article 1 of Development Fee Law No. 147 of 1984 (effective 29 July 2026): (1) EGP 100 per person upon departing Egypt, exempting public passenger/freight drivers and cross-border transit crews/trucks on duty; and (2) EGP 35 per metric ton of cement produced, collected and remitted by cement factories directly to the Egyptian Tax Authority.",
+      "internal_notes_ar": "توجيه لموظف خدمة المستثمرين: يُتحقق من التزام مصانع الأسمنت بتوريد رسم الـ35 جنيهاً للطن لمصلحة الضرائب في المواعيد المحددة، ومراعاة إعفاء أطقم النقل العام والشحن عند استفسارات رسوم المغادرة.",
+      "internal_notes_en": "Staff Guidance: Verify cement factory remittances of EGP 35/ton directly to ETA and apply crew/driver exemptions for departure fees.",
+      "reference_ar": "القانون رقم 148 لسنة 2026 بتعديل بعض أحكام القانون رقم 147 لسنة 1984 بفرض رسم تنمية الموارد المالية للدولة",
+      "reference_en": "Law No. 148 of 2026 Amending State Resource Development Fee Law No. 147 of 1984",
+      "reference_url": "https://eta.gov.eg/sites/default/files/2026-08/law.no_.148.of_.2026.pdf",
+      "effective_date": "2026-07-29",
+      "related_questions_ar": [
+        "ما هي تعديلات ضريبة القيمة المضافة وفق القانون رقم 149 لسنة 2026؟",
+        "ما هي تعديلات قانون الضريبة على الدخل بالقانون رقم 151 لسنة 2026؟",
+        "ما هي تعديلات ضريبة الدمغة على تداول الأوراق المالية وفق القانون رقم 153 لسنة 2026؟"
+      ],
+      "related_questions_en": [
+        "What are the VAT amendments under Law No. 149 of 2026?",
+        "What are the Income Tax Law amendments under Law No. 151 of 2026?",
+        "What are the Stamp Duty amendments on stock exchange transactions under Law No. 153 of 2026?"
+      ]
+    },
+    {
+      "id": "law-149-2026",
+      "track": "both",
+      "category": "vat",
+      "base_frequency": 32,
+      "question_ar": "ما هي تعديلات ضريبة القيمة المضافة وفق القانون رقم 149 لسنة 2026؟",
+      "question_en": "What are the Value Added Tax (VAT) amendments under Law No. 149 of 2026?",
+      "keywords_ar": [
+        "149 لسنة 2026",
+        "قانون 149",
+        "قيمة مضافة",
+        "28 مكرر",
+        "تعليق الضريبة",
+        "آلات ومعدات",
+        "غاز طبيعي",
+        "رد الضريبة",
+        "الأجهزة الطبية"
+      ],
+      "keywords_en": [
+        "law 149",
+        "149 of 2026",
+        "vat",
+        "suspension",
+        "machinery",
+        "medical devices",
+        "natural gas",
+        "refund"
+      ],
+      "answer_ar": "عدّل القانون رقم 149 لسنة 2026 قانون القيمة المضافة رقم 67 لسنة 2016 (ساري من 29 يوليو 2026) بما يشمل: 1) الإبقاء على سعر 5% للآلات والمعدات المستخدمة في الإنتاج والأجهزة الطبية (عدا الأتوبيسات وسيارات الركوب). 2) إضافة المادة (28 مكرراً) لتعليق سداد ضريبة القيمة المضافة على الآلات والمعدات الإنتاجية والأجهزة الطبية المستوردة أو المحلية لمدة سنة قابلة للتمديد حتى 3 سنوات كحد أقصى وتُعفى نهائياً عند استخدامها في الإنتاج الصناعي مع حظر التصرف فيها لمدة 5 سنوات. 3) تقليص مدة انتظار رد الرصيد الدائن بالمادة (30) من 6 فترات إلى أكثر من 4 فترات متتالية (أو أكثر من 3 أشهر فقط لمشروعات القانون 6 لسنة 2025). 4) إعفاء سلع الترانزيت تحت رقابة الجمارك، والأجهزة التعويضية والكراسي المتحركة وأجهزة الغسيل الكلوي والحضانات والأمصال واللقاحات والدم، وخدمات البريد المالية، والخدمات المالية غير المصرفية الخاضعة للرقابة المالية/المركزي، وتنظيم بيع/إيجار الوحدات غير السكنية باستثناء المحال التجارية أو المقار الإدارية المستقلة مع إبقاء إعفاء المقار الدينية والخيرية والتعليمية والصحية. 5) إضافة الغاز الطبيعي لجدول (1) بواقع 20 جنيهاً لكل 1000 قدم مكعب وإلغاء البندين (8) و(10) من الجدول.",
+      "answer_en": "Law No. 149 of 2026 amends VAT Law No. 67 of 2016 (effective 29 July 2026): (1) maintains 5% VAT on production machinery and medical devices (excluding buses/passenger cars); (2) adds Art. 28 bis suspending VAT on imported/local factory machinery and medical devices for 1 year (extendable up to 3 years max), becoming permanently exempt upon industrial use with a 5-year disposal ban; (3) shortens credit-balance VAT refund waiting time under Art. 30 from 6 to >4 consecutive periods (>3 months only for Law 6/2025 SMEs); (4) exempts transit goods under Customs control, medical prosthetics/wheelchairs/dialysis/incubators/vaccines/blood, Egypt Post savings/financial services, FRA/CBE non-bank financial services, and refines non-residential real-estate exemptions (taxing standalone commercial shops/client-facing administrative units while preserving religious/charity/educational/health exemptions); and (5) adds Natural Gas to Schedule I at EGP 20 per 1,000 cu ft while repealing Schedule items (8) and (10).",
+      "internal_notes_ar": "توجيه لموظف خدمة المستثمرين: عند طلب تعليق ضريبة الآلات أو الأجهزة الطبية وفق المادة (28 مكرراً)، يُتحقق من تقديم شهادة التصنيع/الاستخدام الصناعي ومتابعة عدم التصرف خلال 5 سنوات، كما يُطبق قصر مهلة رد الرصيد الدائن إلى 4 فترات (أو 3 أشهر للمنشآت الخاضعة للقانون 6 لسنة 2025).",
+      "internal_notes_en": "Staff Guidance: For Art. 28 bis VAT suspension on machinery/medical equipment, verify industrial production certification and the 5-year disposal restriction; enforce shortened refund periods (>4 periods, or >3 months for Law 6/2025 SMEs).",
+      "reference_ar": "القانون رقم 149 لسنة 2026 بتعديل بعض أحكام قانون الضريبة على القيمة المضافة رقم 67 لسنة 2016",
+      "reference_en": "Law No. 149 of 2026 Amending Value Added Tax Law No. 67 of 2016",
+      "reference_url": "https://eta.gov.eg/sites/default/files/2026-08/law.no_.149.of_.2026.pdf",
+      "effective_date": "2026-07-29",
+      "conditions_ar": [
+        "استخدام الآلات والمعدات المعلق ضريبتها في الإنتاج الصناعي الفعلي مع عدم التصرف فيها خلال 5 سنوات.",
+        "لتطبيق مهلة الرد 3 أشهر، يجب أن يكون المسجل خاضعاً لأحكام القانون رقم 6 لسنة 2025."
+      ],
+      "conditions_en": [
+        "Suspended machinery must be used in actual industrial production and retained for at least 5 years.",
+        "The shortened >3-month refund wait applies specifically to entities enrolled under Law No. 6 of 2025."
+      ],
+      "related_questions_ar": [
+        "ما هي تيسيرات رد ضريبة القيمة المضافة والمقاصة المركزية لعام 2026؟",
+        "ما هو القانون رقم 150 لسنة 2026 بتعديل قانون الإجراءات الضريبية الموحد؟",
+        "ما هي تعديلات قانون الضريبة على الدخل بالقانون رقم 151 لسنة 2026؟"
+      ],
+      "related_questions_en": [
+        "What are the 2026 VAT refund and central clearing facilitation measures?",
+        "What is Law No. 150 of 2026 amending the Unified Tax Procedures Law?",
+        "What are the Income Tax Law amendments under Law No. 151 of 2026?"
+      ]
+    },
+    {
+      "id": "law-150-2026",
+      "track": "both",
+      "category": "procedures",
+      "base_frequency": 24,
+      "question_ar": "ما هو القانون رقم 150 لسنة 2026 بتعديل قانون الإجراءات الضريبية الموحد؟",
+      "question_en": "What is Law No. 150 of 2026 amending the Unified Tax Procedures Law No. 206 of 2020?",
+      "keywords_ar": [
+        "150 لسنة 2026",
+        "قانون 150",
+        "27 مكرر",
+        "38",
+        "البطاقة الضريبية المؤقتة",
+        "الدفاتر والسجلات",
+        "206 لسنة 2020"
+      ],
+      "keywords_en": [
+        "law 150",
+        "150 of 2026",
+        "article 27 bis",
+        "article 38",
+        "temporary tax card",
+        "books and records"
+      ],
+      "answer_ar": "عدّل القانون رقم 150 لسنة 2026 قانون الإجراءات الضريبية الموحد رقم 206 لسنة 2020 (ساري من 29 يوليو 2026) في موضعين أساسيين: 1) تعديل المادة (38 فقرة 1) الخاصة بالالتزام بإمساك الدفاتر والسجلات المنتظمة وذلك دون الإخلال بأحكام القانون رقم 6 لسنة 2025 (المشروعات حتى 20 مليون جنيه) وقانون الشركات رقم 159 لسنة 1981. 2) إضافة المادة (27 مكرراً) التي تجيز لمصلحة الضرائب بناءً على طلب صاحب الشأن إصدار بطاقة ضريبية مؤقتة لمدة ثمانية أشهر لاستيفاء إجراءات التأسيس والتراخيص فقط، ولا يجوز استخدامها في إصدار الفواتير الإلكترونية أو الإيصالات الإلكترونية، وتستحق الضريبة عنها فور انتهاء مدتها أو بدء النشاط الفعلي.",
+      "answer_en": "Law No. 150 of 2026 amends Unified Tax Procedures Law No. 206 of 2020 (effective 29 July 2026): (1) aligns Article 38(1) regular accounting-books mandates without prejudice to SME Law No. 6 of 2025 and Companies Law No. 159 of 1981; and (2) adds Article 27 bis empowering ETA upon request to issue an 8-month Temporary Tax Card solely for incorporation and licensing procedures (prohibited from issuing e-invoices or e-receipts, with tax liability triggered upon expiry).",
+      "internal_notes_ar": "توجيه لموظف خدمة المستثمرين: عند إصدار البطاقة الضريبية المؤقتة وفق المادة (27 مكرراً)، يجب توضيح أنها لأغراض التأسيس والتراخيص فقط ولا تتيح التكويد أو إصدار فواتير/إيصالات إلكترونية إلا بعد استيفاء الملف النهائي ومباشرة النشاط.",
+      "internal_notes_en": "Staff Guidance: When issuing an Art. 27 bis 8-month Temporary Tax Card, note that it is strictly restricted to incorporation/licensing and cannot issue e-invoices or e-receipts until final operational registration.",
+      "reference_ar": "القانون رقم 150 لسنة 2026 بتعديل بعض أحكام قانون الإجراءات الضريبية الموحد رقم 206 لسنة 2020",
+      "reference_en": "Law No. 150 of 2026 Amending Unified Tax Procedures Law No. 206 of 2020",
+      "reference_url": "https://eta.gov.eg/sites/default/files/2026-08/law.no_.150.of_.2026.pdf",
+      "effective_date": "2026-07-29",
+      "related_questions_ar": [
+        "ما هي تيسيرات البطاقة الضريبية المؤقتة لمدة ثمانية أشهر للمستثمرين؟",
+        "ما هي تعديلات قانون الضريبة على الدخل بالقانون رقم 151 لسنة 2026؟",
+        "ما هي مميزات النظام الضريبي المبسط للمشروعات حتى 20 مليون جنيه (قانون 6 لسنة 2025)؟"
+      ],
+      "related_questions_en": [
+        "What is the temporary 8-month tax card facility for investors?",
+        "What are the Income Tax Law amendments under Law No. 151 of 2026?",
+        "What are the benefits of the simplified tax regime up to EGP 20M under Law 6 of 2025?"
+      ]
+    },
+    {
+      "id": "law-151-2026",
+      "track": "both",
+      "category": "income_tax",
+      "base_frequency": 35,
+      "question_ar": "ما هي تعديلات قانون الضريبة على الدخل بالقانون رقم 151 لسنة 2026 (الطرح بالبورصة والتصالح والديون المعدومة)؟",
+      "question_en": "What are the Income Tax Law amendments under Law No. 151 of 2026 (IPO incentive, simplified settlement, bad debts, dividends)?",
+      "keywords_ar": [
+        "151 لسنة 2026",
+        "قانون 151",
+        "الديون المعدومة",
+        "التصرفات العقارية",
+        "توزيعات الأرباح",
+        "البورصة",
+        "15%",
+        "حافز الطرح",
+        "المساهمة التكافلية",
+        "الأرباح الرأسمالية",
+        "تسوية 2022"
+      ],
+      "keywords_en": [
+        "law 151",
+        "151 of 2026",
+        "income tax",
+        "bad debts",
+        "ipo tax credit",
+        "solidarity contribution",
+        "capital gains",
+        "dividends",
+        "thin cap"
+      ],
+      "answer_ar": "أدخل القانون رقم 151 لسنة 2026 تعديلات جوهرية على قانون الضريبة على الدخل رقم 91 لسنة 2005 (ساري من 29 يوليو 2026): 1) حافز الطرح بالبورصة (المادة 3): خصم ضريبي 15% لمدة 3 سنوات عند القيد والطرح بالبورصة بقيمة عادلة لا تقل عن 50 مليار جنيه وطرح ≥20% أو ≥10 مليارات جنيه. 2) تسوية مبسطة للمنازعات والضرائب غير المسواة من 2022 حتى ما قبل مارس 2025 لمن لا يتجاوز رقم أعمالهم 10 ملايين جنيه (المادة 4): مبالغ مقطوعة 1000 / 2500 / 5000 جنيه دون المليون، أو 0.5% / 0.75% / 1% للشرائح من 1 إلى 10 ملايين. 3) التجاوز عن ضريبة الأرباح الرأسمالية غير المسددة عن الأسهم المقيدة بالبورصة من 16 يونيو 2023 حتى تاريخ العمل بالقانون (المادة 5). 4) اعتماد خصم المساهمة التكافلية للتأمين الصحي الشامل ضمن التكاليف، وقواعد خصم الديون المعدومة بعد 12 شهراً (وحتى 10 آلاف جنيه بحد أقصى 1% من المدينين). 5) التصرفات العقارية 2.5% خلال 60 يوماً وإعفاء الحصة العينية بأسهم شركات المساهمة بشرط الاحتفاظ 5 سنوات، وتعديل نسبة الرسملة 2:1 (و4:1 لمشروعات البنية التحتية القومية بمساهمة ≥25%)، وتوزيعات الأرباح 10% (أو 5% للمقيد بالبورصة وإعفاء الأسهم المجانية) مع التوريد خلال 5 أيام عمل. 6) إلغاء المادة 18 (مع الحفاظ على المعاملة حتى السنة المالية 2027) والمواد 39 مكرراً و46 مكرراً 5 و46 مكرراً 7 و49 مكرراً والمادة 7 من القانون 30 لسنة 2023.",
+      "answer_en": "Law No. 151 of 2026 introduces major amendments to Income Tax Law No. 91 of 2005 (effective 29 July 2026): (1) Art. 3 grants a 15% tax credit for 3 years for EGX IPOs with fair market cap ≥EGP 50B and ≥20% or ≥EGP 10B float; (2) Art. 4 establishes simplified lump-sum/turnover settlement for unresolved 2022–pre-March 2025 taxes for turnover ≤EGP 10M (EGP 1,000/2,500/5,000 below 1M; 0.5%/0.75%/1% for 1M–10M); (3) Art. 5 waives unpaid capital gains tax on EGX-listed shares from 16 June 2023 until the law's effective date; (4) allows deducting Universal Health Insurance solidarity contributions, permits bad-debt deductions after 12 months (or ≤EGP 10,000 up to 1% of year-end receivables); (5) keeps 2.5% real-estate disposal tax within 60 days while exempting in-kind JSC share contributions held 5 years, sets 2:1 debt-to-equity (4:1 for qualifying ≥25% national infrastructure projects), sets dividend withholding at 10% (5% EGX-listed, bonus shares exempt) remitted within 5 business days; and (6) repeals Art. 18 (preserved through FY 2027), Arts. 39 bis, 46 bis 5, 46 bis 7, 49 bis, and Art. 7 of Law 30/2023.",
+      "internal_notes_ar": "توجيه لموظف خدمة المستثمرين: مراجعة طلبات التسوية المبسطة للمادة (4) لسنوات 2022–ما قبل مارس 2025 لأقل من 10 ملايين، والتحقق من التجاوز الآلي لضريبة الأرباح الرأسمالية غير المسددة للمقيد بالبورصة عن الفترة منذ 16/6/2023، وتطبيق قواعد خصم المساهمة التكافلية.",
+      "internal_notes_en": "Staff Guidance: Apply Art. 4 simplified 2022–pre-Mar 2025 settlement for turnover ≤EGP 10M, verify the EGX capital-gains tax waiver from 16 June 2023 under Art. 5, and allow Universal Health Insurance solidarity contribution deductions.",
+      "reference_ar": "القانون رقم 151 لسنة 2026 بتعديل بعض أحكام قانون الضريبة على الدخل رقم 91 لسنة 2005",
+      "reference_en": "Law No. 151 of 2026 Amending Income Tax Law No. 91 of 2005",
+      "reference_url": "https://eta.gov.eg/sites/default/files/2026-08/law.no_.151.of_.2026.pdf",
+      "effective_date": "2026-07-29",
+      "related_questions_ar": [
+        "ما هي تعديلات ضريبة الدمغة على تداول الأوراق المالية وفق القانون رقم 153 لسنة 2026؟",
+        "ما هو القانون رقم 152 لسنة 2026 بتجديد العمل بقانون إنهاء المنازعات الضريبية؟",
+        "ما هي شرائح ضريبة الدخل والمرتبات الحالية وحد الإعفاء الشخصي؟"
+      ],
+      "related_questions_en": [
+        "What are the Stamp Duty amendments on stock exchange transactions under Law No. 153 of 2026?",
+        "What is Law No. 152 of 2026 renewing the Tax Dispute Resolution Law?",
+        "What are the current income and salary tax brackets and personal exemption limit?"
+      ]
+    },
+    {
+      "id": "law-153-2026",
+      "track": "both",
+      "category": "facilitation_2025",
+      "base_frequency": 22,
+      "question_ar": "ما هي تعديلات ضريبة الدمغة على تداول الأوراق المالية وفق القانون رقم 153 لسنة 2026؟",
+      "question_en": "What are the Stamp Duty amendments on stock exchange transactions under Law No. 153 of 2026?",
+      "keywords_ar": [
+        "153 لسنة 2026",
+        "قانون 153",
+        "ضريبة الدمغة",
+        "البورصة",
+        "83 مكرر",
+        "نصف في الألف",
+        "التداول في ذات اليوم",
+        "صانع السوق"
+      ],
+      "keywords_en": [
+        "law 153",
+        "153 of 2026",
+        "stamp duty",
+        "83 bis",
+        "stock exchange",
+        "egx",
+        "0.5 per mille",
+        "same day trading",
+        "market maker"
+      ],
+      "answer_ar": "عدّل القانون رقم 153 لسنة 2026 المادة (83 مكرراً) من قانون ضريبة الدمغة رقم 111 لسنة 1980 وألغى المادة الخامسة من القانون 199 لسنة 2020 (ساري من 29 يوليو 2026): تُفرض ضريبة دمغة على إجمالي عمليات بيع الأسهم المقيدة بالبورصة المصرية (عدا صناديق المؤشرات) بواقع 0.5 في الألف يتحملها البائع و0.5 في الألف يتحملها المشتري، وتُخفض إلى 0.25 في الألف لكل طرف في عمليات البيع والشراء في ذات اليوم (T+0)، مع إعفاء صناع السوق والتوريد خلال 5 أيام من الشهر التالي.",
+      "answer_en": "Law No. 153 of 2026 amends Article 83 bis of Stamp Duty Law No. 111 of 1980 and repeals Article 5 of Law 199/2020 (effective 29 July 2026): imposes stamp duty on gross sales of EGX-listed shares (excluding ETFs) at 0.5 per mille (0.05%) on the seller and 0.5 per mille on the buyer, reduced to 0.25 per mille each for same-day trading, with an exemption for market makers and remittance within 5 days of the following month.",
+      "internal_notes_ar": "توجيه لموظف خدمة المستثمرين: تلتزم شركة مصر للمقاصة والإيداع والقيد المركزي أو الجهة القائمة بالتسوية بتحصيل الضريبة وتوريدها خلال الخمسة أيام الأولى من الشهر التالي، مع إعفاء معاملات صانع السوق وصناديق المؤشرات.",
+      "internal_notes_en": "Staff Guidance: MCDR/clearing entities must collect and remit within the first 5 days of the following month; ensure market maker and ETF exemptions are honored.",
+      "reference_ar": "القانون رقم 153 لسنة 2026 بتعديل المادة (83 مكرراً) من قانون ضريبة الدمغة رقم 111 لسنة 1980",
+      "reference_en": "Law No. 153 of 2026 Amending Article 83 bis of Stamp Duty Law No. 111 of 1980",
+      "reference_url": "https://eta.gov.eg/sites/default/files/2026-08/law.no_.153.of_.2026.pdf",
+      "effective_date": "2026-07-29",
+      "related_questions_ar": [
+        "ما هي تعديلات قانون الضريبة على الدخل بالقانون رقم 151 لسنة 2026 (الطرح بالبورصة والتصالح والديون المعدومة)؟",
+        "ما هي تعديلات ضريبة القيمة المضافة وفق القانون رقم 149 لسنة 2026؟",
+        "ما هو القانون رقم 152 لسنة 2026 بتجديد العمل بقانون إنهاء المنازعات الضريبية؟"
+      ],
+      "related_questions_en": [
+        "What are the Income Tax Law amendments under Law No. 151 of 2026 (IPO incentive, simplified settlement, bad debts, dividends)?",
+        "What are the Value Added Tax (VAT) amendments under Law No. 149 of 2026?",
+        "What is Law No. 152 of 2026 renewing the Tax Dispute Resolution Law?"
+      ]
+    },
+    {
+      "id": "eta-instructions-forms-2025",
+      "track": "internal",
+      "category": "audit_internal",
+      "base_frequency": 21,
+      "question_ar": "ما هي التعليمات التنفيذية 17 و25 لسنة 2025 والنماذج (1 و2) لتطبيق حزمة التيسيرات؟",
+      "question_en": "What are ETA Executive Instructions No. 17 & 25 of 2025 and Forms 1 & 2 under Decision No. 90 of 2025?",
+      "keywords_ar": [
+        "تعليمات 17",
+        "تعليمات 25",
+        "قرار 90",
+        "نموذج 1",
+        "نموذج 2",
+        "تصويب الخطأ",
+        "التهرب الضريبي",
+        "التصرفات العقارية"
+      ],
+      "keywords_en": [
+        "instructions 17",
+        "instructions 25",
+        "decision 90",
+        "form 1",
+        "form 2",
+        "evasion",
+        "correction minutes"
+      ],
+      "answer_ar": "توضح التعليمات التنفيذية رقم 17 و25 لسنة 2025 وقرار رئيس المصلحة رقم 90 لسنة 2025 آليات التطبيق العملي لحزمة التيسيرات: 1) التقديم الإلكتروني حصراً عبر بوابة التسهيلات والمشورة الرسمية (https://ssp.eta.gov.eg/) لـ «نموذج (1) تيسيرات» لطلب تسوية النزاع و«نموذج (2) تيسيرات» لطلب محاسبة التصرفات العقارية أو الأوراق المالية غير المقيدة — علماً بأن ملفات PDF المتاحة للنماذج للعرض والاطلاع فقط ولا تُستخدم للتقديم اليدوي. 2) تحرير محضر تصويب إذا أخطأ الممول في تعبئة بيانات النماذج دون إهدار حقه. 3) استبعاد حالات التهرب الضريبي من تيسيرات التسوية. 4) تأكيد عدم خضوع المنشآت المطبقة للقانون 6 لسنة 2025 لنظام الخصم والتحصيل تحت حساب الضريبة (المادة 11).",
+      "answer_en": "ETA Executive Instructions No. 17 & 25 of 2025 and Head Decision No. 90 of 2025 govern operational execution: (1) official submissions occur exclusively online via https://ssp.eta.gov.eg/ for Form 1 (dispute settlement) and Form 2 (real-estate disposals & unlisted share capital gains)—downloadable PDF forms are for viewing/reference only; (2) preparing formal correction minutes for clerical form errors so taxpayer rights are preserved; (3) strict exclusion of tax evasion cases; and (4) non-application of withholding deductions on Law 6/2025 taxpayers.",
+      "internal_notes_ar": "ضوابط داخلية: روابط النماذج والتشريعات المعتمدة متاحة للموظفين على بوابة التسهيلات: نموذج (1) تسوية النزاع، نموذج (2) محاسبة التصرفات العقارية، التعليمات التنفيذية 17 و25، وقرار 90 لسنة 2025.",
+      "internal_notes_en": "Internal Protocol: Use official ETA Form 1 and Form 2 links, verify no pending tax evasion file exists before approving Law 5/2025 settlements, and document form corrections via formal minutes.",
+      "reference_ar": "التعليمات التنفيذية رقم 17 و25 لسنة 2025 وقرار رئيس المصلحة رقم 90 لسنة 2025 ونموذجا (1) و(2) تيسيرات",
+      "reference_en": "ETA Executive Instructions No. 17 & 25 of 2025, Head Decision No. 90 of 2025 & Forms 1 & 2",
+      "reference_url": "https://eta.gov.eg/sites/default/files/2025-05/instructions.no_.25.of_.2025.pdf",
+      "effective_date": "2025-05-01",
+      "related_questions_ar": [
+        "ما هي شروط تسوية المنازعات وتقديم الإقرارات المعدلة وفق قانون 5 لسنة 2025؟",
+        "ما هي مميزات النظام الضريبي المبسط للمشروعات حتى 20 مليون جنيه (قانون 6 لسنة 2025)؟",
+        "كيف أقدم طلباً لوحدة دعم المستثمرين أو وحدة الرأي المسبق أو وحدة الشكاوى على البوابة؟"
+      ],
+      "related_questions_en": [
+        "What are the dispute settlement and penalty-free amended return rules under Law 5 of 2025?",
+        "What are the benefits of the simplified tax regime up to EGP 20M under Law 6 of 2025?",
+        "How do I submit a request to the Investor Support, Advance Rulings, or Complaints Units on the portal?"
+      ]
+    },
+    {
+      "id": "eta-units-portal-videos-2025",
+      "track": "both",
+      "category": "facilitation_2025",
+      "base_frequency": 28,
+      "question_ar": "كيف أقدم طلباً لوحدة دعم المستثمرين أو وحدة الرأي المسبق أو وحدة الشكاوى على البوابة؟",
+      "question_en": "How do I submit a request to the Investor Support, Advance Rulings, or Complaints Units on the ETA Facilitation Portal?",
+      "keywords_ar": [
+        "وحدة دعم المستثمرين",
+        "وحدة الرأي المسبق",
+        "وحدة الشكاوى",
+        "متابعة طلبات الوحدات",
+        "بوابة التسهيلات",
+        "استكمال الملف",
+        "ISU",
+        "16395",
+        "فيديو تعريفي"
+      ],
+      "keywords_en": [
+        "investor support unit",
+        "advance rulings unit",
+        "complaints unit",
+        "portal",
+        "video guide",
+        "profile completion",
+        "isu",
+        "16395"
+      ],
+      "answer_ar": "تتيح البوابة الإلكترونية للتسهيلات الضريبية والمشورة (https://ssp.eta.gov.eg/) التقديم الإلكتروني لـ: 1) وحدة دعم المستثمرين (ISU@eta.gov.eg)، 2) وحدة الرأي المسبق (Advance.Decs@eta.gov.eg)، 3) وحدة الشكاوى (والخط الساخن 16395 ومنظومة شكاوى التحفيز https://portal-complaint.eta.gov.eg/)، بالإضافة إلى منصة المشورة لإبداء الرأي في مسودات القوانين والقرارات قبل صدورها. ويُشترط استكمال «الملف الشخصي» بعد تأكيد البريد الإلكتروني فقط للوصول إلى نماذج التسهيلات الضريبية وطلبات وحدة دعم المستثمرين، بينما لا يُشترط استكمال الملف الشخصي لتقديم طلبات وحدة الرأي المسبق أو وحدة الشكاوى (للمسجل وغير المسجل). تُرفع المستندات بصيغة (jpg / png / pdf) بحد أقصى 25 ميجابايت للملف، ويُحفظ «رقم الطلب» لمتابعته عبر أيقونة «متابعة طلبات الوحدات».",
+      "answer_en": "The official ETA Tax Facilitation & Consultation Portal (https://ssp.eta.gov.eg/) enables electronic requests to: (1) Investor Support Unit (ISU@eta.gov.eg), (2) Advance Rulings Unit (Advance.Decs@eta.gov.eg), (3) Complaints Unit (hotline 16395 & https://portal-complaint.eta.gov.eg/), plus the Consultation Platform for feedback on draft tax legislation before issuance. After email verification, completing the User Profile is required ONLY for Facilitation Forms and the Investor Support Unit—NOT for Advance Rulings or Complaints. Attachments must be jpg/png/pdf (max 25 MB), and the generated Request Number is used to track status under 'Follow Up Unit Requests'.",
+      "internal_notes_ar": "توجيه لموظف خدمة المستثمرين: توجيه الممولين عند تعذر الدخول لنماذج التسهيلات أو دعم المستثمرين إلى التحقق من البريد الإلكتروني وإكمال نسبة 100% من الملف الشخصي، وتزويدهم برقم الطلب للمتابعة عبر تبويب «متابعة طلبات الوحدات».",
+      "internal_notes_en": "Staff Guidance: If a user cannot open Facilitation Forms or Investor Support Unit forms, confirm email verification and 100% profile completion; remind users that Advance Rulings and Complaints do not require full profile completion.",
+      "reference_ar": "الدليل التعريفي لحزمة الحوافز والتسهيلات الضريبية (ص32–40) والفيديوهات الإرشادية الرسمية لوحدات المصلحة",
+      "reference_en": "First Tax Facilitation Guidebook (pp. 32–40) & Six Official ETA Portal Instructional Videos",
+      "reference_url": "https://eta.gov.eg/sites/default/files/2025-02/the_tax_incentives_and_facilitation_guide.v1.pdf",
+      "effective_date": "2025-03-20",
+      "documents_ar": [
+        "صورة البطاقة الشخصية سارية أو جواز السفر لغير المقيمين.",
+        "سند الوكالة (إن وُجد) وصورة البطاقة الضريبية أو وثيقة البيانات للمسجلين، بصيغة jpg / png / pdf بحد أقصى 25 ميجابايت."
+      ],
+      "documents_en": [
+        "Valid National ID copy or passport for non-residents.",
+        "Power of attorney (if applicable) and tax card/registration details for registrants (jpg/png/pdf, max 25 MB)."
+      ],
+      "steps_ar": [
+        "الدخول إلى بوابة التسهيلات الضريبية بموقع مصلحة الضرائب وتسجيل حساب وتفعيله عبر رابط البريد الإلكتروني.",
+        "إكمال الملف الشخصي (مطلوب فقط لنماذج التسهيلات ووحدة دعم المستثمرين؛ غير مطلوب للرأي المسبق والشكاوى).",
+        "تعبئة بيانات الوحدة المختصة ورفع المستندات ثم الضغط على «بدء الخدمة» وحفظ رقم الطلب للمتابعة من «متابعة طلبات الوحدات»."
+      ],
+      "steps_en": [
+        "Access the ETA Facilitation Portal, register, and verify your email address.",
+        "Complete your user profile (required only for Facilitation Forms & Investor Support; skipped for Advance Rulings & Complaints).",
+        "Submit the unit request with attachments (≤25 MB), copy the Request Number, and track progress via 'Follow Up Unit Requests'."
+      ],
+      "related_questions_ar": [
+        "ما هي التعليمات التنفيذية 17 و25 لسنة 2025 والنماذج (1 و2) لتطبيق حزمة التيسيرات؟",
+        "ما هي آلية الفحص بالعينة وتبسيط الإقرارات ومنظومة معايير المرتبات الموحدة؟",
+        "ما هو القانون رقم 150 لسنة 2026 بتعديل قانون الإجراءات الضريبية الموحد؟"
+      ],
+      "related_questions_en": [
+        "What are ETA Executive Instructions No. 17 & 25 of 2025 and Forms 1 & 2 under Decision No. 90 of 2025?",
+        "What are the Risk-Based Sample Audit, Simplified Returns, and Unified Payroll Criteria measures?",
+        "What is Law No. 150 of 2026 amending the Unified Tax Procedures Law No. 206 of 2020?"
+      ]
+    },
+    {
+      "id": "eta-sample-audit-simplified-returns-2025",
+      "track": "both",
+      "category": "facilitation_2025",
+      "base_frequency": 22,
+      "question_ar": "ما هي آلية الفحص بالعينة وتبسيط الإقرارات ومنظومة معايير المرتبات الموحدة؟",
+      "question_en": "What are the Risk-Based Sample Audit, Simplified Returns, and Unified Payroll Criteria measures?",
+      "keywords_ar": [
+        "فحص بالعينة",
+        "مخاطر",
+        "تبسيط الإقرارات",
+        "غير مؤيدة بمستندات",
+        "2025",
+        "2026",
+        "معايير المرتبات",
+        "إقرارات مبسطة"
+      ],
+      "keywords_en": [
+        "sample audit",
+        "risk based",
+        "simplified returns",
+        "unsupported returns",
+        "payroll criteria",
+        "audit checklist"
+      ],
+      "answer_ar": "تضمن الدليل التعريفي لحزمة التسهيلات الضريبية (ص 41–46) خمسة مسارات إجرائية كبرى: 1) التوسع في نظام الفحص بالعينة استناداً إلى منظومة إدارة المخاطر لتشمل كافة المراكز والمأموريات المدمجة بدلاً من الفحص الشامل لجميع الممولين. 2) تبسيط نماذج الإقرارات الضريبية وإلغاء الجداول التحليلية غير المؤثرة. 3) الإعلان المسبق عن مستندات الفحص المطلوبة لتهيئة الممولين. 4) الإلغاء التدريجي للإقرارات غير المؤيدة بمستندات اعتباراً من عام 2025 للأشخاص الاعتبارية وعام 2026 للأشخاص الطبيعيين. 5) منظومة توحيد أسس ومعايير احتساب ضريبة المرتبات والأجور إلكترونياً.",
+      "answer_en": "Pages 41–46 of the First Facilitation Guidebook detail five operational reforms: (1) expanding Risk-Based Sample Audits across all integrated tax centers and offices; (2) introducing simplified electronic tax return forms; (3) pre-publishing required audit checklists in advance; (4) phasing out non-documented returns starting 2025 for legal entities and 2026 for natural persons; and (5) implementing the Unified Payroll Tax Calculation Criteria platform.",
+      "internal_notes_ar": "توجيه لموظف خدمة المستثمرين: عند استفسار الممول عن الفحص السنوي، توضيح خضوعه لمنظومة العينات بناءً على مؤشرات المخاطر، وإحالته إلى مستندات الفحص المعلنة مسبقاً ومنظومة توحيد معايير المرتبات.",
+      "internal_notes_en": "Staff Guidance: Explain risk-based sample selection criteria and direct taxpayers to pre-published audit document lists and the Unified Payroll platform.",
+      "reference_ar": "الدليل التعريفي لحزمة الحوافز والتسهيلات الضريبية (ص41–46) — مصلحة الضرائب المصرية",
+      "reference_en": "First Tax Facilitation Guidebook (pp. 41–46) — Egyptian Tax Authority",
+      "reference_url": "https://eta.gov.eg/sites/default/files/2025-02/the_tax_incentives_and_facilitation_guide.v1.pdf",
+      "effective_date": "2025-02-13",
+      "related_questions_ar": [
+        "ما هي إجراءات الفحص الضريبي الميداني والمكتبي وإخطار الممول بالنماذج؟",
+        "ما هي شرائح ضريبة الدخل والمرتبات الحالية وحد الإعفاء الشخصي؟",
+        "كيف أقدم طلباً لوحدة دعم المستثمرين أو وحدة الرأي المسبق أو وحدة الشكاوى على البوابة؟"
+      ],
+      "related_questions_en": [
+        "What are the standard procedures for desk and field tax audits and issuing assessment notices?",
+        "What are the current income and salary tax brackets and personal exemption limit?",
+        "How do I submit a request to the Investor Support, Advance Rulings, or Complaints Units on the ETA Facilitation Portal?"
+      ]
+    },
+    {
+      "id": "ann-temp-tax-card-8m",
+      "track": "both",
+      "category": "facilitation_2025",
+      "base_frequency": 23,
+      "question_ar": "ما هي تيسيرات البطاقة الضريبية المؤقتة لمدة ثمانية أشهر للمستثمرين؟",
+      "question_en": "What is the temporary 8-month tax card facility for investors?",
+      "keywords_ar": [
+        "بطاقة ضريبية مؤقتة",
+        "8 أشهر",
+        "ثمانية أشهر",
+        "تأسيس",
+        "مستثمرين",
+        "إجراءات تأسيسية",
+        "شركة جديدة"
+      ],
+      "keywords_en": [
+        "temporary tax card",
+        "8 months",
+        "eight months",
+        "incorporation",
+        "new investor",
+        "startup"
+      ],
+      "answer_ar": "تُمنح البطاقة الضريبية المؤقتة لمدة 8 أشهر حصراً للأنشطة ذات الطبيعة الخاصة (كالمصانع والمشروعات الإستراتيجية) التي يمتلك فيها المستثمر مقراً إدارياً فقط ويحتاج مهلة لاستصدار موافقات وتراخيص وتوفير سند حيازة موقع النشاط الفعلي، وبعد توفيق الأوضاع يستخرج البطاقة الدائمة (5 سنوات). يُغلق التعامل بالفواتير والإيصالات الإلكترونية أمام حاملي البطاقة المؤقتة لحين التحول للبطاقة الدائمة ضماناً لجدية النشاط؛ أما الأنشطة التجارية والخدمية النمطية المستوفية للمستندات ومقر النشاط فتُصدر لها البطاقة الدائمة (5 سنوات) فوراً دون بطاقة مؤقتة.",
+      "answer_en": "The 8-month temporary tax card is granted exclusively to special activities (such as factories and strategic projects) where investors hold only an administrative office while awaiting site possession titles and multi-agency permits, converting to a 5-year permanent card upon regularization. E-invoicing and e-receipt systems are locked for temporary cardholders until permanent registration; standard commercial/service businesses with a single premise and complete documents still receive the 5-year permanent tax card immediately.",
+      "reference_ar": "إعلان مصلحة الضرائب المصرية بشأن البطاقة الضريبية المؤقتة لمدة ثمانية أشهر",
+      "reference_en": "Egyptian Tax Authority Announcement on the 8-Month Temporary Tax Card",
+      "reference_url": "https://portal.eta.gov.eg/ar/news/btaqat-drybyt-mwqtt-lmdt-8-ashhr-lmsandt-almstthmryn-fy-srt-anha-alajraat-altasysyt-lmshrwathm",
+      "effective_date": "2026-01-01",
+      "guidance_route_ar": "المسار الموصى به: للمستثمرين الجدد في مرحلة التأسيس، اطلب البطاقة الضريبية المؤقتة (8 أشهر) لتسريع استخراج التراخيص وفتح الحسابات البنكية.",
+      "guidance_route_en": "Recommended Route: New investors during incorporation can request the 8-month temporary tax card to expedite licensing and setup.",
+      "related_questions_ar": [
+        "ما هي شروط القائمة البيضاء وكروت التميز الضريبي؟",
+        "ما هي تيسيرات التمويل للمشروعات الصغيرة والمتوسطة؟",
+        "ما هي مميزات النظام الضريبي المبسط للمشروعات حتى 20 مليون جنيه (قانون 6 لسنة 2025)؟"
+      ],
+      "related_questions_en": [
+        "What are the White List and Tax Excellence Card benefits?",
+        "What are the SME financing facilitation announcements?",
+        "What are the benefits of the simplified tax regime up to EGP 20M under Law 6 of 2025?"
+      ]
+    },
+    {
+      "id": "ann-white-list-excellence",
+      "track": "both",
+      "category": "facilitation_2025",
+      "base_frequency": 26,
+      "question_ar": "ما هي القائمة البيضاء وكروت التميز الضريبي للممولين الملتزمين؟",
+      "question_en": "What are the White List and Tax Excellence Cards for compliant taxpayers?",
+      "keywords_ar": [
+        "القائمة البيضاء",
+        "كروت التميز",
+        "التميز الضريبي",
+        "بلاتينيوم",
+        "ذهبي",
+        "فضي",
+        "مؤتمر شكراً",
+        "ممولين ملتزمين"
+      ],
+      "keywords_en": [
+        "white list",
+        "whitelist",
+        "excellence card",
+        "platinum",
+        "gold",
+        "silver",
+        "compliant taxpayers"
+      ],
+      "answer_ar": "تطلق المصلحة «القائمة البيضاء» لأكثر الممولين التزاماً بغض النظر عن حجم النشاط، ويتم اختيار المنضمين إليها آلياً دون تدخل بشري وفق معايير محددة وتُسلَّم ضمن فعاليات مؤتمر «شكراً». يُقسم المنضمون إلى ثلاثة مستويات لـ «كارت التميز الضريبي»: البلاتينيوم، الذهبي، والفضي؛ ويحصل حاملو الكارت البلاتينيوم على مزايا أبرزها: رد فوري لضريبة القيمة المضافة، خط ساخن خاص، والأفضلية في خدمات وحدة دعم المستثمرين ووحدة الرأي المسبق.",
+      "answer_en": "ETA establishes the 'White List' for highly compliant taxpayers regardless of turnover, with fully automated algorithmic selection free of human intervention (presented at the 'Shokran' Conference). Enrollees are tiered into three Tax Excellence Cards—Platinum, Gold, and Silver—with Platinum holders receiving instant VAT refunds, a dedicated hotline, and priority service at Investor Support and Advance Rulings Units.",
+      "reference_ar": "إعلان مصلحة الضرائب المصرية بشأن القائمة البيضاء وكروت التميز الضريبي",
+      "reference_en": "Egyptian Tax Authority Announcement on the White List & Tax Excellence Cards",
+      "reference_url": "https://portal.eta.gov.eg/ar/news/ryys-mslht-aldrayb-tltqy-ada-aljmyt-almsryt-allbnanyt-lrjal-alamal",
+      "effective_date": "2026-01-01",
+      "related_questions_ar": [
+        "ما هي تيسيرات رد ضريبة القيمة المضافة والمقاصة المركزية لعام 2026؟",
+        "ما هي تيسيرات البطاقة الضريبية المؤقتة لمدة ثمانية أشهر للمستثمرين؟",
+        "ما هي تيسيرات التمويل للمشروعات الصغيرة والمتوسطة؟"
+      ],
+      "related_questions_en": [
+        "What are the 2026 VAT refund and central clearing facilitation measures?",
+        "What is the temporary 8-month tax card facility for investors?",
+        "What are the SME financing facilitation announcements?"
+      ]
+    },
+    {
+      "id": "ann-sme-financing",
+      "track": "external",
+      "category": "sme",
+      "base_frequency": 19,
+      "question_ar": "ما هي مبادرة التمويل والتيسيرات الموجهة للمشروعات الصغيرة والمتوسطة؟",
+      "question_en": "What are the financing and facilitation announcements for SMEs?",
+      "keywords_ar": [
+        "تمويل",
+        "المشروعات الصغيرة",
+        "جهاز تنمية المشروعات",
+        "مراكز متميزة",
+        "الخدمات المصدرة",
+        "تسعير المعاملات",
+        "القاهرة الجديدة",
+        "العلمين",
+        "الشيخ زايد"
+      ],
+      "keywords_en": [
+        "financing",
+        "sme financing",
+        "msmeda",
+        "distinguished centers",
+        "exported services",
+        "transfer pricing appeals",
+        "second package"
+      ],
+      "answer_ar": "تشمل الحوافز المصاحبة للحزمة الثانية (26 بنداً): 1) حوافز تمويلية جديدة تقدمها وزارة المالية بالتنسيق مع جهاز تنمية المشروعات الصغيرة للمنضمين للنظام الضريبي المبسط (القانون 6 لسنة 2025). 2) إنشاء مراكز خدمات ضريبية متميزة بنظام الشباك الواحد في القاهرة الجديدة والعلمين الجديدة والشيخ زايد. 3) إصدار دليل إرشادي شامل للخدمات المصدّرة وفق المعايير الدولية. 4) البدء في الفصل بين الفحص التجاري وفحص تسعير المعاملات واستحداث مرحلة للطعن على نتائج فحص تسعير المعاملات.",
+      "answer_en": "Complementary initiatives across the 26-item Second Facilitation Package include: (1) new financing incentives from the Ministry of Finance in coordination with MSMEDA for Law 6/2025 enrollees; (2) Distinguished One-Stop Tax Service Centers in New Cairo, New Alamein, and Sheikh Zayed; (3) a comprehensive Exported Services Tax Guide aligned with international standards; and (4) separating commercial audits from Transfer Pricing audits while creating a dedicated TP appeals review stage.",
+      "reference_ar": "بيانات مصلحة الضرائب المصرية الرسمية (لقاء الغرفة النمساوية وغرفة التجارة الأمريكية) — حزمة التسهيلات الثانية",
+      "reference_en": "Official ETA Releases (Austrian & AmCham Meetings) — Second Tax Facilitation Package",
+      "reference_url": "https://portal.eta.gov.eg/ar/news/lqa-ryys-mslht-aldrayb-almsryt-m-ghrft-altjart-alnmsawyt",
+      "effective_date": "2026-01-01",
+      "related_questions_ar": [
+        "ما هي مميزات النظام الضريبي المبسط للمشروعات حتى 20 مليون جنيه (قانون 6 لسنة 2025)؟",
+        "ما هي إجراءات تطبيق النظام الضريبي المبسط وفق قرار وزير المالية رقم 420 لسنة 2025؟",
+        "ما هي القائمة البيضاء وكروت التميز الضريبي للممولين الملتزمين؟"
+      ],
+      "related_questions_en": [
+        "What are the benefits of the simplified tax regime up to EGP 20M under Law 6 of 2025?",
+        "What are the implementation procedures for the simplified tax regime under Ministerial Decree No. 420 of 2025?",
+        "What are the White List and Tax Excellence Cards for compliant taxpayers?"
+      ]
+    },
+    {
+      "id": "eta-real-estate-disposal-mobile-2026",
+      "track": "both",
+      "category": "income_tax",
+      "base_frequency": 25,
+      "question_ar": "ما هي تيسيرات ضريبة التصرفات العقارية (2.5%) وتطبيق الهاتف المحمول وإعفاء أقارب الدرجة الأولى؟",
+      "question_en": "What are the updated Real Estate Disposal Tax rules (2.5%, 60-day payment, first-degree relative exemption, and Mobile App)?",
+      "keywords_ar": [
+        "التصرفات العقارية",
+        "2.5%",
+        "60 يوم",
+        "أقارب الدرجة الأولى",
+        "تطبيق موبايل",
+        "أبليكشن",
+        "مخالصة إلكترونية",
+        "بيع شقة",
+        "عقار"
+      ],
+      "keywords_en": [
+        "real estate disposal",
+        "2.5%",
+        "60 days",
+        "first degree relatives",
+        "mobile app",
+        "electronic clearance",
+        "property sale"
+      ],
+      "answer_ar": "ضمن الحزمة الثانية للتسهيلات الضريبية والقانون 151 لسنة 2026: 1) توحيد نسبة ضريبة التصرفات العقارية لغير التجار عند 2.5% مهما بلغ عدد التصرفات. 2) مد مهلة الإخطار والسداد إلى 60 يوماً من تاريخ التصرف بدلاً من شهر. 3) إعفاء كامل من ضريبة التصرفات العقارية عند البيع بين أقارب الدرجة الأولى. 4) إطلاق تطبيق هاتف محمول (Mobile App) مخصص للأشخاص الطبيعيين يتيح الإخطار بالتصرف وحساب الضريبة وسدادها والحصول على المخالصة إلكترونياً بسهولة.",
+      "answer_en": "Under the Second Facilitation Package and Law No. 151 of 2026: (1) real estate disposal tax for non-traders is unified at 2.5% regardless of transaction count; (2) reporting and payment deadline is extended from 30 days to 60 days from disposal; (3) transfers between first-degree relatives are fully exempt; and (4) a dedicated Mobile Application enables individuals to report disposals, compute tax automatically, pay, and obtain electronic clearance.",
+      "internal_notes_ar": "توجيه لموظف خدمة المستثمرين: مراجعة التحقق من صلة القرابة من الدرجة الأولى في حالات الإعفاء، ومراعاة مهلة الـ60 يوماً من تاريخ التصرف وتوجيه الأفراد لتطبيق التصرفات العقارية لاستخراج المخالصة الإلكترونية.",
+      "internal_notes_en": "Staff Guidance: Verify first-degree relationship documentation for exemptions, apply the 60-day payment window, and guide individuals to the Real Estate Disposals mobile app for electronic clearance.",
+      "reference_ar": "القانون رقم 151 لسنة 2026 وبيان مصلحة الضرائب المصرية بشأن حزمة التسهيلات الثانية",
+      "reference_en": "Law No. 151 of 2026 & Official ETA Second Facilitation Package Release",
+      "reference_url": "https://portal.eta.gov.eg/ar/news/ryys-mslht-aldrayb-tltqy-ada-aljmyt-almsryt-allbnanyt-lrjal-alamal",
+      "effective_date": "2026-07-29",
+      "related_questions_ar": [
+        "ما هي تعديلات قانون الضريبة على الدخل بالقانون رقم 151 لسنة 2026 (الطرح بالبورصة والتصالح والديون المعدومة)؟",
+        "ما هي القائمة البيضاء وكروت التميز الضريبي للممولين الملتزمين؟",
+        "ما هي تيسيرات البطاقة الضريبية المؤقتة لمدة ثمانية أشهر للمستثمرين؟"
+      ],
+      "related_questions_en": [
+        "What are the Income Tax Law amendments under Law No. 151 of 2026 (IPO incentive, simplified settlement, bad debts, dividends)?",
+        "What are the White List and Tax Excellence Cards for compliant taxpayers?",
+        "What is the temporary 8-month tax card facility for investors?"
+      ]
+    }
+  ]
+}

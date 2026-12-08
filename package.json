@@ -1,0 +1,14 @@
+{
+  "name": "smart-tax-assistant",
+  "version": "1.0.0",
+  "description": "Bilingual (AR/EN) Smart Tax Assistant web app with External Taxpayer Track, Internal Staff Track, FAQ Analytics Dashboard, and JSON-driven knowledge base.",
+  "type": "module",
+  "scripts": {
+    "start": "node backend/server.js",
+    "test": "node --test tests/*.test.js"
+  },
+  "dependencies": {
+    "multer": "^2.5.0",
+    "pdf-parse": "^2.4.5"
+  }
+}

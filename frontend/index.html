@@ -1,0 +1,369 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>المساعد الضريبي الذكي | Smart Tax Assistant</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="./css/styles.css" />
+</head>
+<body>
+  <div id="workspace-shell" class="workspace-shell">
+    <!-- Mobile Sidebar Backdrop -->
+    <div id="sidebar-backdrop" class="sidebar-backdrop" hidden></div>
+
+    <!-- Collapsible Sidebar (Right in RTL, Left in LTR) -->
+    <aside id="sidebar" class="sidebar" aria-label="Sidebar Navigation">
+      <div class="sidebar-top">
+        <div class="sidebar-brand">
+          <div class="brand-text">
+            <span id="brand-title" class="brand-title">المساعد الضريبي الذكي</span>
+          </div>
+        </div>
+        <button id="sidebar-collapse-btn" type="button" class="icon-btn" title="طي القائمة الجانبية" aria-label="Collapse sidebar">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" class="icon-md">
+            <rect x="3" y="4" width="18" height="16" rx="3" />
+            <line x1="15" y1="4" x2="15" y2="20" />
+          </svg>
+        </button>
+      </div>
+
+      <!-- + New Chat Button -->
+      <div class="sidebar-section">
+        <button id="new-chat-btn" type="button" class="new-chat-btn" title="محادثة جديدة">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" class="icon-sm">
+            <path d="M12 20h9" />
+            <path d="M16.5 3.5a2.121 2.121 0 0 1 3 3L7 19l-4 1 1-4L16.5 3.5z" />
+          </svg>
+          <span id="new-chat-label">محادثة جديدة</span>
+        </button>
+      </div>
+
+      <!-- Mode Switcher (External vs Internal) -->
+      <div class="sidebar-section">
+        <div id="mode-section-label" class="sidebar-label">تبديل المسار</div>
+        <div class="mode-switcher" role="radiogroup" aria-labelledby="mode-section-label">
+          <button id="mode-external-btn" type="button" class="mode-btn active" data-mode="external" aria-checked="true" role="radio">
+            <span class="mode-dot mode-dot-ext"></span>
+            <span class="mode-copy">
+              <strong id="mode-ext-title">وضع الممول والمستثمر</strong>
+              <small id="mode-ext-sub">المسار الخارجي</small>
+            </span>
+          </button>
+
+          <button id="mode-internal-btn" type="button" class="mode-btn" data-mode="internal" aria-checked="false" role="radio">
+            <span class="mode-dot mode-dot-int"></span>
+            <span class="mode-copy">
+              <strong id="mode-int-title">وضع موظف خدمة المستثمرين</strong>
+              <small id="mode-int-sub">المسار الداخلي</small>
+            </span>
+          </button>
+        </div>
+      </div>
+
+      <!-- Tools & Data -->
+      <div class="sidebar-section sidebar-tools">
+        <div id="tools-section-label" class="sidebar-label">الأدوات والبيانات</div>
+
+        <button id="open-dashboard-btn" type="button" class="sidebar-tool-btn" title="لوحة متابعة أكثر الأسئلة تكراراً">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" class="icon-sm">
+            <rect x="3" y="3" width="7" height="7" rx="1.5" />
+            <rect x="14" y="3" width="7" height="7" rx="1.5" />
+            <rect x="3" y="14" width="7" height="7" rx="1.5" />
+            <rect x="14" y="14" width="7" height="7" rx="1.5" />
+          </svg>
+          <span id="open-dashboard-label">لوحة متابعة أكثر الأسئلة تكراراً</span>
+        </button>
+
+        <button id="open-estimator-btn" type="button" class="sidebar-tool-btn" title="حاسبة القانون 6 الاسترشادية">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" class="icon-sm">
+            <rect x="4" y="2" width="16" height="20" rx="3" />
+            <line x1="8" y1="6" x2="16" y2="6" />
+            <line x1="8" y1="11" x2="8" y2="11.01" />
+            <line x1="12" y1="11" x2="12" y2="11.01" />
+            <line x1="16" y1="11" x2="16" y2="11.01" />
+            <line x1="8" y1="15" x2="8" y2="15.01" />
+            <line x1="12" y1="15" x2="12" y2="15.01" />
+            <line x1="16" y1="15" x2="16" y2="15.01" />
+          </svg>
+          <span id="open-estimator-label">حاسبة القانون 6 الاسترشادية</span>
+        </button>
+
+        <button id="reload-json-btn" type="button" class="sidebar-tool-btn" title="📄 رفع قرار / قانون (PDF / TXT)">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" class="icon-sm">
+            <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z" />
+            <polyline points="14 2 14 8 20 8" />
+            <line x1="12" y1="18" x2="12" y2="12" />
+            <polyline points="9 15 12 12 15 15" />
+          </svg>
+          <span id="reload-json-label">📄 رفع قرار / قانون (PDF / TXT)</span>
+        </button>
+      </div>
+
+      <!-- Sidebar Footer: Language Switcher -->
+      <div class="sidebar-footer">
+        <button id="lang-toggle-btn" type="button" class="lang-switch-btn">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" class="icon-sm">
+            <circle cx="12" cy="12" r="10" />
+            <line x1="2" y1="12" x2="22" y2="12" />
+            <path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z" />
+          </svg>
+          <span id="lang-toggle-label">English</span>
+        </button>
+      </div>
+    </aside>
+
+    <!-- Main Full-Height Chat Workspace -->
+    <main id="chat-workspace" class="chat-workspace is-welcome-state">
+      <!-- Minimal Top Bar -->
+      <header class="chat-topbar">
+        <div class="topbar-start">
+          <button id="sidebar-expand-btn" type="button" class="icon-btn topbar-menu-btn" title="إظهار القائمة الجانبية" aria-label="Toggle sidebar">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" class="icon-md">
+              <rect x="3" y="4" width="18" height="16" rx="3" />
+              <line x1="15" y1="4" x2="15" y2="20" />
+            </svg>
+          </button>
+          <div id="active-mode-pill" class="active-mode-pill external">
+            <span class="pill-dot"></span>
+            <span id="active-mode-text">وضع الممول والمستثمر — المسار الخارجي</span>
+          </div>
+        </div>
+
+        <div class="topbar-end">
+          <span id="toast-status" class="toast-status" role="status" aria-live="polite" hidden></span>
+        </div>
+      </header>
+
+      <!-- Scrollable Central Thread / Welcome Area -->
+      <div id="chat-scroll-area" class="chat-scroll-area">
+        <!-- Centered Welcome State (visible when current mode thread is empty) -->
+        <section id="welcome-screen" class="welcome-screen">
+          <div class="welcome-hero">
+            <h1 id="welcome-greeting" class="welcome-greeting">أهلاً بك في المساعد الضريبي</h1>
+            <p id="welcome-subtitle" class="welcome-subtitle">اسأل عن حزمة التيسيرات الضريبية 2025–2026، الإقرارات، القيمة المضافة، أو الفاتورة الإلكترونية.</p>
+          </div>
+        </section>
+
+        <!-- Chat Messages Thread -->
+        <div id="chat-thread" class="chat-thread" aria-live="polite" hidden></div>
+      </div>
+
+      <!-- Floating Prompt Dock (Centered in Welcome State, Bottom in Chat State — Gemini Style) -->
+      <footer class="prompt-dock">
+        <div class="prompt-dock-inner">
+          <!-- Attachment Preview Chip (for OCR / File) -->
+          <div id="attachment-bar" class="attachment-bar" hidden>
+            <div class="attachment-chip">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" class="icon-xs">
+                <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z" />
+                <polyline points="14 2 14 8 20 8" />
+              </svg>
+              <span id="attachment-name" class="attachment-name"></span>
+              <button id="remove-attachment-btn" type="button" class="attachment-remove" aria-label="Remove attachment">✕</button>
+            </div>
+          </div>
+
+          <form id="prompt-form" class="floating-prompt-box" autocomplete="off">
+            <input id="ocr-file-input" type="file" accept="image/*,.pdf,.txt,.csv,.json,.mp3,.wav,.m4a,.ogg,audio/*" hidden />
+
+            <button id="attach-ocr-btn" type="button" class="prompt-icon-btn prompt-plus-btn" title="إرفاق ملف أو صورة (OCR)" aria-label="Attach file or OCR image">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" class="icon-md">
+                <line x1="12" y1="5" x2="12" y2="19" />
+                <line x1="5" y1="12" x2="19" y2="12" />
+              </svg>
+              <span id="attach-ocr-label" class="prompt-btn-text sr-only">OCR</span>
+            </button>
+
+            <textarea
+              id="prompt-input"
+              class="prompt-textarea"
+              rows="1"
+              placeholder="اسأل المساعد الضريبي"
+            ></textarea>
+
+            <div class="prompt-tools-end">
+              <button id="voice-btn" type="button" class="prompt-icon-btn" title="تسجيل رسالة صوتية" aria-label="Record voice message">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" class="icon-md">
+                  <path d="M12 1a3 3 0 0 0-3 3v8a3 3 0 0 0 6 0V4a3 3 0 0 0-3-3z" />
+                  <path d="M19 10v2a7 7 0 0 1-14 0v-2" />
+                  <line x1="12" y1="19" x2="12" y2="23" />
+                  <line x1="8" y1="23" x2="16" y2="23" />
+                </svg>
+                <span id="voice-status-dot" class="voice-pulse" hidden></span>
+              </button>
+
+              <button id="send-btn" type="submit" class="send-circle-btn" title="إرسال" aria-label="Send" hidden>
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" class="icon-sm send-icon">
+                  <line x1="22" y1="2" x2="11" y2="13" />
+                  <polygon points="22 2 15 22 11 13 2 9 22 2" />
+                </svg>
+              </button>
+            </div>
+          </form>
+
+          <!-- Gemini-style centered mode pills & quick suggestions (visible in welcome state) -->
+          <div id="welcome-dock-extras" class="welcome-dock-extras">
+            <div class="gemini-mode-pills" role="group" aria-label="Quick Mode Switch">
+              <button id="pill-mode-ext" type="button" class="gemini-pill active" data-mode="external">دردشة الممول</button>
+              <button id="pill-mode-int" type="button" class="gemini-pill" data-mode="internal">مسار الموظفين</button>
+            </div>
+          </div>
+        </div>
+      </footer>
+
+      <!-- Full-Workspace Page: Top FAQs Analytics Dashboard (inline, non-popup) -->
+      <section id="dashboard-modal" class="dashboard-page" aria-labelledby="dash-title" hidden>
+        <div class="dashboard-page-inner">
+          <div class="dashboard-page-header">
+            <div>
+              <h2 id="dash-title" class="modal-heading">لوحة متابعة أكثر الأسئلة تكراراً</h2>
+              <p id="dash-subtitle" class="modal-subheading"></p>
+            </div>
+          </div>
+
+          <div class="modal-dash-body">
+            <!-- KPI Cards -->
+            <div class="kpi-grid">
+              <div class="kpi-card">
+                <span id="kpi-total-label" class="kpi-label">إجمالي الاستفسارات</span>
+                <strong id="kpi-total-value" class="kpi-value">0</strong>
+              </div>
+              <div class="kpi-card kpi-external">
+                <span id="kpi-ext-label" class="kpi-label">المسار الخارجي (الممولين)</span>
+                <strong id="kpi-ext-value" class="kpi-value">0</strong>
+              </div>
+              <div class="kpi-card kpi-internal">
+                <span id="kpi-int-label" class="kpi-label">المسار الداخلي (الموظفين)</span>
+                <strong id="kpi-int-value" class="kpi-value">0</strong>
+              </div>
+              <div class="kpi-card kpi-danger">
+                <span id="kpi-pii-label" class="kpi-label">محاولات رقم قومي / ضريبي مرفوضة</span>
+                <strong id="kpi-pii-value" class="kpi-value">0</strong>
+              </div>
+            </div>
+
+            <!-- Filters -->
+            <div class="filter-bar">
+              <div class="filter-group">
+                <label id="filter-track-label" for="dash-track-filter">المسار:</label>
+                <select id="dash-track-filter" class="filter-select">
+                  <option value="all" id="opt-track-all">الكل</option>
+                  <option value="external" id="opt-track-ext">الممولون والمستثمرون</option>
+                  <option value="internal" id="opt-track-int">موظفو خدمة المستثمرين</option>
+                </select>
+              </div>
+              <div class="filter-group">
+                <label id="filter-cat-label" for="dash-cat-filter">التصنيف:</label>
+                <select id="dash-cat-filter" class="filter-select"></select>
+              </div>
+              <div class="filter-group filter-search-group">
+                <input id="dash-search-input" type="search" class="filter-input" placeholder="ابحث داخل الأسئلة والمراجع..." />
+              </div>
+            </div>
+
+            <!-- Dashboard Grid -->
+            <div class="dashboard-grid">
+              <div class="dash-card">
+                <h3 id="top-faq-heading" class="dash-card-heading">أكثر الأسئلة تكراراً</h3>
+                <div id="top-faq-list" class="faq-rank-list"></div>
+              </div>
+
+              <div class="dash-side-stack">
+                <div class="dash-card">
+                  <h3 id="cat-breakdown-heading" class="dash-card-heading">التوزيع حسب التصنيف الضريبي</h3>
+                  <div id="category-breakdown-list" class="category-bars"></div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+  </div>
+
+  <!-- Law 6/2025 Advisory Simplified Tax Estimator Modal -->
+  <div id="estimator-modal" class="modal-backdrop" hidden>
+    <div class="modal-dialog modal-md" role="dialog" aria-modal="true" aria-labelledby="est-modal-title">
+      <div class="modal-header">
+        <div>
+          <h2 id="est-modal-title" class="modal-heading">التقدير الاسترشادي للضريبة — القانون رقم 6 لسنة 2025</h2>
+          <p id="est-modal-subtitle" class="modal-subheading">متاح فقط لشرائح النظام الضريبي المبسط (حجم أعمال حتى 20 مليون جنيه سنوياً) — تقدير غير ملزم.</p>
+        </div>
+        <button id="close-estimator-btn" type="button" class="icon-btn" aria-label="Close">✕</button>
+      </div>
+      <div class="modal-body estimator-body">
+        <div class="est-input-group">
+          <label id="est-turnover-label" for="est-turnover-input">حجم الأعمال السنوي (بالجنيه المصري):</label>
+          <input id="est-turnover-input" type="number" min="1" step="1000" class="filter-input est-input" placeholder="مثال: 1500000" value="1500000" />
+        </div>
+        <div id="est-presets" class="est-presets"></div>
+        <div id="est-result-box" class="est-result-box"></div>
+      </div>
+      <div class="modal-footer">
+        <button id="est-ask-chat-btn" type="button" class="btn-primary-sm">إدراج التقدير في المحادثة</button>
+        <button id="close-estimator-btn-2" type="button" class="btn-outline-sm">إغلاق</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Smart Law/Decree Upload Modal (PDF / TXT) -->
+  <div id="upload-doc-modal" class="modal-backdrop" hidden>
+    <div class="modal-dialog modal-md" role="dialog" aria-modal="true" aria-labelledby="upload-doc-title">
+      <div class="modal-header">
+        <div>
+          <h2 id="upload-doc-title" class="modal-heading">📄 رفع قرار / قانون (PDF / TXT)</h2>
+          <p id="upload-doc-subtitle" class="modal-subheading">يستخرج النظام تلقائياً اسم القرار وتاريخ السريان والمهلة ويُفعّله فوراً دون إعادة تشغيل السيرفر.</p>
+        </div>
+        <button id="close-upload-doc-btn" type="button" class="icon-btn" aria-label="Close">✕</button>
+      </div>
+      <div class="modal-body upload-doc-body">
+        <label id="upload-dropzone" class="upload-dropzone" for="upload-doc-input">
+          <input id="upload-doc-input" type="file" accept=".pdf,.txt" hidden />
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" class="icon-lg">
+            <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4" />
+            <polyline points="17 8 12 3 7 8" />
+            <line x1="12" y1="3" x2="12" y2="15" />
+          </svg>
+          <strong id="upload-dropzone-label">اختر أو أسقط ملف قرار أو قانون (.pdf أو .txt)</strong>
+          <span id="upload-selected-file" class="upload-selected-file">لم يتم اختيار ملف بعد</span>
+        </label>
+
+        <div id="upload-doc-loading" class="upload-doc-loading" hidden>
+          <span class="thinking-dots"><span></span><span></span><span></span></span>
+          <span id="upload-doc-loading-text">جارٍ قراءة الملف واستخراج بيانات القرار وتفعيله...</span>
+        </div>
+
+        <div id="upload-doc-error" class="bot-rejected-box" hidden></div>
+
+        <div id="upload-doc-result" class="upload-doc-result" hidden></div>
+      </div>
+      <div class="modal-footer">
+        <button id="upload-doc-submit-btn" type="button" class="btn-primary-sm" disabled>رفع وتحليل وتفعيل فوري</button>
+        <button id="close-upload-doc-btn-2" type="button" class="btn-outline-sm">إغلاق</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- JSON Schema Helper Modal -->
+  <div id="json-modal" class="modal-backdrop" hidden>
+    <div class="modal-dialog modal-md" role="dialog" aria-modal="true" aria-labelledby="json-modal-title">
+      <div class="modal-header">
+        <h3 id="json-modal-title" class="modal-heading">backend/data/tax_laws.json</h3>
+        <button id="close-json-modal-btn" type="button" class="icon-btn" aria-label="Close">✕</button>
+      </div>
+      <div class="modal-body">
+        <pre id="json-template-preview" class="code-preview"></pre>
+      </div>
+      <div class="modal-footer">
+        <button id="copy-json-template-btn" type="button" class="btn-primary-sm">نسخ قالب إضافة قانون جديد</button>
+        <button id="close-json-modal-btn-2" type="button" class="btn-outline-sm">إغلاق</button>
+      </div>
+    </div>
+  </div>
+
+  <script type="module" src="./js/app.js"></script>
+</body>
+</html>

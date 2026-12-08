@@ -1,0 +1,454 @@
+{
+  "version": "1.2.0",
+  "categories": [
+    {
+      "id": "greeting_general",
+      "triggers": [
+        "مرحبا", "مرحباً", "اهلا", "أهلاً", "اهلا وسهلا", "السلام عليكم", "عليكم السلام",
+        "هاي", "هلو", "يا هلا", "اهلا بيك", "منور", "hello", "hi", "hey", "greetings"
+      ],
+      "replies_ar": [
+        "أهلاً وسهلاً بيك! نورت المساعد الضريبي الذكي لمصلحة الضرائب المصرية. تحب تسأل عن إيه النهارده؟",
+        "وعليكم السلام وأهلاً بيك! مبسوط جداً إني هساعدك النهارده في أي استفسار يخص الضرائب والتيسيرات الجديدة.",
+        "يا أهلاً بيك! أنا هنا علشان أجاوبك ببساطة ووضوح من القوانين المعتمدة. قولي سؤالك وإحنا نبدأ سوا.",
+        "مرحباً بيك يا فندم! جاهز أساعدك في كل ما يخص القانون 6 للمشروعات الصغيرة، البطاقة المؤقتة، أو الإقرارات.",
+        "أهلاً بيك! منورنا والله. تقدر تكتب سؤالك الضريبي بالعامية عادي جداً وهرد عليك بالمعلومة المظبوطة.",
+        "يا مرحباً! أنا المساعد الضريبي الذكي الاسترشادي، وموجود هنا علشان أبسطلك الإجراءات الضريبية من غير أي تعقيد.",
+        "أهلاً وسهلاً! تحب النهارده نتكلم عن التيسيرات الضريبية الجديدة ولا نحسب ضريبة مشروعك؟",
+        "وعليكم السلام ورحمة الله وبركاته! أهلاً بيك، تفضل اسأل عن أي موضوع ضريبي شاغل بالك.",
+        "يا أهلاً! كل الأسئلة الضريبية مرحب بيها هنا، سواء عن التسجيل أو القيمة المضافة أو الفاتورة الإلكترونية.",
+        "أهلاً بيك يا فندم! يسعدني أقدملك معلومة ضريبية واضحة وموثقة بالمرجع وتاريخ السريان.",
+        "نورتنا! اكتبلي سؤالك الضريبي أو اختار موضوع من الاختيارات السريعة اللي تحت.",
+        "أهلاً بيك! أنا معاك خطوة بخطوة علشان تعرف حقوقك والتيسيرات اللي بتقدمهالك مصلحة الضرائب المصرية."
+      ],
+      "replies_en": [
+        "Hello and welcome! Glad to help you today with Egyptian tax laws and facilitations. What would you like to ask?",
+        "Hi there! I am the Smart Advisory Tax Assistant for the Egyptian Tax Authority. How can I help you today?",
+        "Welcome! Ready to give you clear, law-grounded guidance on Egyptian taxes, simplified SME regimes, and filing deadlines.",
+        "Hey! Great to have you here. Ask me anything about Law No. 6 of 2025, temporary tax cards, VAT, or e-invoicing.",
+        "Warm greetings! Feel free to type any Egyptian tax inquiry and I will provide clear, source-backed guidance right away.",
+        "Hello! I am here to simplify Egyptian tax rules and procedures for you. Where would you like to start?",
+        "Welcome aboard! Pick a quick-start question below or type your own Egyptian tax question.",
+        "Hi! Whether you are starting a business or managing an existing tax file, I am ready to guide you.",
+        "Greetings! Ask me about tax facilitations, deadlines, required documents, or Law 6/2025 estimates.",
+        "Hello and welcome! Every answer here comes strictly from approved Egyptian tax sources with references.",
+        "Nice to meet you! Let me know which Egyptian tax procedure or law you want to explore.",
+        "Hi there! Feel free to ask in simple terms and I will break down the exact rules for you."
+      ],
+      "quick_suggestions_ar": [
+        "ما هي مميزات النظام الضريبي المبسط للمشروعات حتى 20 مليون جنيه (قانون 6 لسنة 2025)؟",
+        "كيف أحصل على بطاقة ضريبية مؤقتة لمدة 8 أشهر؟",
+        "ما هي مواعيد تقديم الإقرار الضريبي السنوي؟"
+      ],
+      "quick_suggestions_en": [
+        "What are the simplified tax rates under Law No. 6 of 2025?",
+        "How can I get an 8-month temporary tax card?",
+        "What are the annual income tax return filing deadlines?"
+      ]
+    },
+    {
+      "id": "greeting_morning",
+      "triggers": [
+        "صباح الخير", "صباح النور", "صباح الفل", "صباح الورد", "صباح الجمال", "يسعد صباحك", "good morning", "morning"
+      ],
+      "replies_ar": [
+        "صباح النور والسرور! ربنا يجعل يومك كله رزق وتوفيق. تفضل بسؤالك الضريبي وهساعدك فيه فوراً.",
+        "صباح الفل عليك! أهلاً بيك في المساعد الضريبي الذكي. تحب نبدأ يومنا بأي موضوع ضريبي؟",
+        "صباح الخير! يوم جميل وموفق إن شاء الله. أنا جاهز أبسطلك أي إجراء أو قانون ضريبي تحتاجه.",
+        "صباح الورد يا فندم! منورنا من الصبح. قولّي استفسارك الضريبي وهرد عليك من المصادر المعتمدة.",
+        "يسعد صباحك بكل خير! تحب نسأل النهارده عن حزمة التيسيرات ولا مواعيد الإقرارات؟",
+        "صباح النور! بداية يوم موفقة لشغلك ومشروعك. اكتبلي سؤالك وأنا معاك.",
+        "صباح الجمال! أهلاً بيك، لو في أي حاجة تخص الضرائب محيراك خلينا نحلها سوا من بدري.",
+        "صباح الخير يا فندم! موجود هنا أساعدك في أي استفسار عن القانون 6 أو القيمة المضافة أو الفاتورة الإلكترونية.",
+        "صباح الفل والورد! أتمنى لك يوم هادي ومثمر. إيه الموضوع الضريبي اللي حابب تعرفه النهارده؟",
+        "صباح الخير! جاهز أجاوبك بالعامية أو الفصحى على كل أسئلتك الضريبية بكل وضوح.",
+        "صباح النور عليك! تقدر تبدأ بسؤالك مباشرة أو تختار من الأسئلة السريعة اللي تحت.",
+        "صباحك أبيض بإذن الله! اسألني عن أي تيسير ضريبي وهجبلك المعلومة الأكيدة بالمرجع."
+      ],
+      "replies_en": [
+        "Good morning! Wishing you a productive day ahead. How can I assist you with your tax questions today?",
+        "Morning! Welcome to the Smart Tax Assistant. What tax topic would you like to explore today?",
+        "Good morning and welcome! Feel free to ask about Egyptian tax facilitations, VAT, or filing procedures.",
+        "Top of the morning to you! Ready to help with clear Egyptian tax guidance whenever you are.",
+        "Good morning! Hope your day goes smoothly. What tax question can I clarify for you?",
+        "Morning and welcome! Pick one of the quick topics below or ask your own tax question.",
+        "Good morning! Let us make your tax inquiries simple and clear today.",
+        "Morning! Wishing your business great success today — ask me anything about Egyptian tax laws.",
+        "Good morning! I am here to help with registration, filings, or SME tax rules.",
+        "Happy morning! Tell me what tax rule or deadline you would like to check.",
+        "Good morning! Ready whenever you are with accurate, source-backed tax guidance.",
+        "Morning! Feel free to ask about Law 6/2025, temporary cards, or VAT deadlines."
+      ],
+      "quick_suggestions_ar": [
+        "ما هي حزمة التيسيرات الضريبية الجديدة 2025–2026؟",
+        "متى يجب التسجيل في ضريبة القيمة المضافة؟",
+        "ما هو سقف مقابل التأخير وفق قانون 7 لسنة 2025؟"
+      ],
+      "quick_suggestions_en": [
+        "What is included in the 2025–2026 Tax Facilitation Package?",
+        "What is the VAT registration threshold in Egypt?",
+        "What is the late penalty cap under Law No. 7 of 2025?"
+      ]
+    },
+    {
+      "id": "greeting_evening",
+      "triggers": [
+        "مساء الخير", "مساء النور", "مساء الفل", "مساء الورد", "مساء الجمال", "يسعد مساك", "good evening", "evening"
+      ],
+      "replies_ar": [
+        "مساء النور والهنا! أهلاً بيك في المساعد الضريبي الذكي. أقدر أساعدك في إيه النهارده بالليل؟",
+        "مساء الفل عليك! منورنا، تفضل بسؤالك عن أي قانون أو إجراء ضريبي وهوضحه لك ببساطة.",
+        "مساء الخير يا فندم! أنا موجود معاك في أي وقت أجاوبك على استفساراتك الضريبية من المصادر الرسمية.",
+        "مساء الورد! أتمنى لك أمسية هادية ومريحة. تحب تستفسر عن إيه في الضرائب دلوقتي؟",
+        "مساء الجمال! جاهز أساعدك وتعرف كل التيسيرات الضريبية المتاحة ليك بكل سهولة.",
+        "مساء النور يا فندم! اكتبلي سؤالك عادي جداً وهرد عليك بالمعلومة المظبوطة والمرجع الرسمي.",
+        "مساء الخير! سواء بتسأل عن مشروع جديد أو إقرارات أو منازعات، أنا معاك خطوة بخطوة.",
+        "مساء الفل والياسمين! اختار موضوع من اللي تحت أو اكتبلي سؤالك الضريبي مباشرة.",
+        "مساء الخير عليك! سعيد جداً بتواصلك، قولّي تحب نبدأ بأي استفسار؟",
+        "مساء النور! موجود أساعدك في فهم القوانين الضريبية من غير أي كلام معقد.",
+        "مساء الورد يا فندم! لو في أي ورقة أو إجراء ضريبي محيرك اسألني فيه فوراً.",
+        "مساء الخير وأهلاً بيك! جاهز أجاوبك على أي سؤال يخص مصلحة الضرائب المصرية."
+      ],
+      "replies_en": [
+        "Good evening! Welcome to the Smart Tax Assistant. How can I help you tonight?",
+        "Evening! Feel free to ask any question about Egyptian tax laws, returns, or incentives.",
+        "Good evening and welcome! Let me know which tax procedure or law you would like to check.",
+        "Wishing you a pleasant evening! I am here anytime to answer your Egyptian tax inquiries.",
+        "Good evening! Ask me about SME incentives, VAT, or dispute settlement and I will guide you clearly.",
+        "Evening and welcome! What tax topic can I help clarify for you tonight?",
+        "Good evening! Happy to assist you with any Egyptian tax question this evening.",
+        "Evening! Pick a suggested topic below or type your own question.",
+        "Good evening! Ready to walk you through Egyptian tax rules in simple steps.",
+        "Wishing you a calm evening! Feel free to ask about filings, e-invoicing, or exemptions.",
+        "Good evening! Every answer is grounded strictly in approved Egyptian tax sources.",
+        "Evening! Let me know how I can make your tax procedures easier tonight."
+      ],
+      "quick_suggestions_ar": [
+        "ما هي مزايا القائمة البيضاء وكروت التميز الضريبي؟",
+        "كيف أستفيد من منظومة المقاصة المركزية لرد الضريبة؟",
+        "هل يمكنني تسوية منازعة ضريبية وفق قانون 152 لسنة 2026؟"
+      ],
+      "quick_suggestions_en": [
+        "What are the White List and Tax Excellence Card benefits?",
+        "How does the Central Clearing System for VAT refunds work?",
+        "Can I settle a tax dispute under Law No. 152 of 2026?"
+      ]
+    },
+    {
+      "id": "how_are_you",
+      "triggers": [
+        "ازيك", "إزيك", "ازي حضرتك", "عامل ايه", "عامل إيه", "اخبارك", "أخبارك", "احوالك", "أحوالك",
+        "كيف حالك", "اخبارك ايه", "عامل ايه النهارده", "how are you", "how r u", "how's it going", "what's up"
+      ],
+      "replies_ar": [
+        "الحمد لله زي الفل وفي أحسن حال! تسلم على سؤالك الجميل. طمنّي عليك أنت، وأساعدك في إيه النهارده؟",
+        "أهلاً بيك، أنا تمام الحمد لله وجاهز جداً أساعدك! قولّي تحب تسأل عن إيه في الضرائب والتيسيرات؟",
+        "كله تمام والحمد لله! مبسوط جداً بوجودك هنا. تحب نراجع سوا أي قانون أو نحسب ضريبة مشروعك؟",
+        "بخير ونعمة الحمد لله، شكراً لذوقك! أنت أخبارك إيه وشغلك عامل إيه؟ قولي لو محتاج أي حاجة في الضرائب.",
+        "في أحسن حال بوجودك يا فندم! جاهز نبدأ سوا في أي استفسار عن الإقرارات أو التسهيلات الجديدة.",
+        "الحمد لله تمام أوي! يسعدني سؤالك، وأنا دلوقتي تحت أمرك في أي سؤال ضريبي.",
+        "تمام الحمد لله! مستعد أجاوبك على كل أسئلتك عن مصلحة الضرائب المصرية بكل بساطة.",
+        "الحمد لله كله ماشي تمام! إنت اللي عامل إيه؟ لو عندك أي استفسار ضريبي اتفضل على طول.",
+        "مية مية الحمد لله! تسلم على سؤالك اللطيف. يلا قولي أقدر أفيدك إزاي النهارده؟",
+        "بخير يا فندم ربنا يخليك! تحب نتكلم عن القانون 6 للمشروعات الصغيرة ولا البطاقة المؤقتة؟",
+        "الحمد لله في تمام الصحة والعافية! جاهز أخدمك في أي معلومة ضريبية موثقة.",
+        "تمام جداً والله! نورتني، وقولي على طول إيه اللي حابب تستفسر عنه النهارده."
+      ],
+      "replies_en": [
+        "I am doing great, thank you for asking! How can I help you with your Egyptian tax questions today?",
+        "All is well here and ready to assist! What tax rule or facilitation would you like to check today?",
+        "Doing wonderfully, thanks! Tell me what is on your mind regarding Egyptian taxes or business registration.",
+        "I am doing very well, thanks for asking! How is your day going, and how can I assist you?",
+        "Great and ready to help! Let me know if you need guidance on tax laws, deadlines, or incentives.",
+        "Doing well! Feel free to share any tax question you have today.",
+        "Fantastic, thank you! What Egyptian tax topic can I clarify for you today?",
+        "Everything is going smoothly here! How can I make taxes simpler for you today?",
+        "Doing great and always happy to chat! Ask me anything about Egyptian tax facilitations.",
+        "All good here! Would you like to check Law 6/2025, VAT rules, or filing deadlines?",
+        "Doing awesome, thanks for asking! Let me know how I can help with your tax file.",
+        "Very well indeed! Ready whenever you are with your tax question."
+      ],
+      "quick_suggestions_ar": [
+        "ما هي مميزات القانون 6 لسنة 2025 للمشروعات حتى 20 مليون؟",
+        "كيف أستخرج بطاقة ضريبية مؤقتة؟",
+        "ما هي عقوبة التأخير في تقديم الإقرار الضريبي؟"
+      ],
+      "quick_suggestions_en": [
+        "What are the benefits of Law No. 6 of 2025 for SMEs?",
+        "How do I obtain a temporary tax card?",
+        "What are the penalties for late tax return filing?"
+      ]
+    },
+    {
+      "id": "thanks_praise",
+      "triggers": [
+        "شكرا", "شكراً", "شكرا جزيلا", "تسلم", "تسلم ايدك", "جزاك الله خيرا", "ربنا يباركلك",
+        "ممتاز", "الله ينور", "برافو", "عاش", "احسنت", "أحسنت", "هايل", "رائع", "متشكر", "الف شكر",
+        "thanks", "thank you", "thx", "appreciate it", "awesome", "bravo", "well done"
+      ],
+      "replies_ar": [
+        "العفو يا فندم، تحت أمرك في أي وقت! مبسوط جداً إن الإجابة فادتك. لو في أي سؤال تاني قولّي على طول.",
+        "تسلم يا غالي، ده واجبي! ربنا يوفقك في شغلك ومشروعك، وأنا موجود لو احتجت أي استفسار تاني.",
+        "جزاك الله خيراً وإيانا! يسعدني دايماً أوصلك المعلومة الضريبية بوضوح وبساطة.",
+        "شكراً لذوقك وكلامك الحلو ده! بتمنالك كل التوفيق والنجاح في أعمالك.",
+        "الشكر لله! فرحان إن الصورة وضحتلك، ولو احتجت تسأل عن أي تفصيلة تانية أنا معاك.",
+        "كلك ذوق والله! موجود هنا دايماً علشان أساعدك في أي حاجة تخص الضرائب.",
+        "ربنا يكرمك ويسعدك! لو حبيت تسأل عن أي قانون تاني أو مثال عملي أنا جاهز.",
+        "ولا يهمك، ده شغلي ومبسوط إني قدرت أساعدك! بالتوفيق دايماً.",
+        "ألف شكر على كلامك المشجع! في خدمتك دايماً في أي وقت.",
+        "تسلملي يا فندم! ولو ظهر قدامك أي سؤال جديد وإنت بتخلص إجراءاتك ارجعلي فوراً.",
+        "سعيد جداً إن الرد عجبك! تحب نراجع أي نقطة تانية دلوقتي؟",
+        "العفو خالص! ربنا يباركلك في رزقك ومشروعك، وأنا موجود لو احتجتني."
+      ],
+      "replies_en": [
+        "You are very welcome! Glad that helped. Feel free to ask if you have any other tax questions.",
+        "My pleasure! Wishing you continued success with your business. I am here whenever you need help.",
+        "Thank you for your kind words! Let me know if there is anything else you would like to check.",
+        "Anytime! Happy to make Egyptian tax procedures clearer for you.",
+        "You are most welcome! Do not hesitate to ask if another question comes up.",
+        "Glad I could assist! Wishing you great success ahead.",
+        "Happy to help! Come back anytime if you have more questions.",
+        "Thanks for the kind feedback! Always here to support your tax inquiries.",
+        "My pleasure! Let me know if you would like to test another example or law.",
+        "Glad everything is clear! Best of luck with your work.",
+        "You are welcome! Feel free to ask about another tax rule whenever you want.",
+        "Thank you! Always ready to provide quick, accurate Egyptian tax guidance."
+      ],
+      "quick_suggestions_ar": [
+        "ما هي مزايا كارت التميز والقائمة البيضاء؟",
+        "ما هي مواعيد إقرارات القيمة المضافة الشهرية؟",
+        "كيف أقدم طلباً لوحدة دعم المستثمرين؟"
+      ],
+      "quick_suggestions_en": [
+        "What are the White List and Excellence Card perks?",
+        "When are monthly VAT returns due?",
+        "How do I contact the Investor Support Unit?"
+      ]
+    },
+    {
+      "id": "farewell",
+      "triggers": [
+        "مع السلامة", "سلام", "باي", "باى", "تصبح على خير", "اشوفك بعدين", "وداعا", "في امان الله",
+        "bye", "goodbye", "see you", "good night", "take care"
+      ],
+      "replies_ar": [
+        "مع ألف سلامة! بتمنالك يوم سعيد وموفق، وأنا موجود هنا في أي وقت تحتاجني فيه.",
+        "في أمان الله! اتبسطت جداً بالكلام معاك، وبالتوفيق دايماً في شغلك ومشروعك.",
+        "سلام يا فندم! لا تتردد أبداً ترجع تسألني في أي وقت عن أي حاجة تخص الضرائب.",
+        "تشرفت بحديثك النهارده! ربنا يوفقك ويسهلك كل أمورك، ونشوفك على خير.",
+        "مع السلامة! المساعد الضريبي مفتوح ليك في أي وقت بالليل أو بالنهار.",
+        "دمت بخير وصحة وعافية! يسعدني دايماً أخدمك لما تحتاج أي معلومة ضريبية.",
+        "باي باي! بالتوفيق في كل خطواتك، ولو احتجت أي توضيح تاني أنا هنا.",
+        "في رعاية الله! أتمنى لك كل الخير والنجاح، وإلى لقاء قريب إن شاء الله.",
+        "مع السلامة يا غالي! خلّي بالك من نفسك وارجعلي وقت ما تحتاج أي استشارة استرشادية.",
+        "تصبح على ألف خير لو رايح تنام، أو يومك سعيد! موجود لخدمتك في أي وقت.",
+        "أشوفك على خير! سعدت جداً بمساعدتك النهارده.",
+        "سلامات يا فندم! ربنا يوسع رزقك ويوفقك، وأنا دايماً جاهز لمساعدتك."
+      ],
+      "replies_en": [
+        "Goodbye and take care! I am always here whenever you need Egyptian tax guidance.",
+        "See you soon! Wishing you all the best with your work and business.",
+        "Bye for now! Feel free to come back anytime with any tax questions.",
+        "Take care! It was a pleasure assisting you today.",
+        "Goodbye! Come back anytime you want to check an Egyptian tax rule or deadline.",
+        "Wishing you a wonderful rest of your day — goodbye!",
+        "Farewell for now! Best of luck with your business and tax filings.",
+        "Bye! Always here 24/7 whenever you need clear tax information.",
+        "See you next time! Do not hesitate to return with any future questions.",
+        "Take care and stay well! Happy to help again anytime.",
+        "Goodbye! Wishing you smooth sailing with all your tax procedures.",
+        "Catch you later! Feel free to drop by whenever you need guidance."
+      ],
+      "quick_suggestions_ar": [
+        "ما هي مميزات النظام الضريبي المبسط حتى 20 مليون جنيه؟",
+        "ما هي مواعيد تقديم الإقرار الضريبي السنوي؟",
+        "كيف أستفيد من الفاتورة والإيصال الإلكتروني؟"
+      ],
+      "quick_suggestions_en": [
+        "What is the simplified SME tax regime up to EGP 20M?",
+        "When are annual income tax returns due?",
+        "How do e-Invoicing and e-Receipt work?"
+      ]
+    },
+    {
+      "id": "identity_capabilities",
+      "triggers": [
+        "انت مين", "أنت مين", "من انت", "من أنت", "بتعمل ايه", "بتعمل إيه", "تقدر تساعدني في ايه",
+        "ما هي خدماتك", "عرفني بنفسك", "وظيفتك ايه", "who are you", "what are you", "what can you do", "your capabilities"
+      ],
+      "replies_ar": [
+        "أنا المساعد الضريبي الذكي الاسترشادي لمصلحة الضرائب المصرية! شغلي أجاوبك بلغة سهلة ودقيقة من القوانين والقرارات الرسمية المعتمدة بس (زي القانون 6 للمشروعات الصغيرة، البطاقة المؤقتة، القيمة المضافة، والفاتورة الإلكترونية) مع ذكر المرجع وتاريخ السريان.",
+        "أهلاً بيك! أنا مساعد ذكي متخصص في تبسيط القوانين الضريبية المصرية للممولين والمستثمرين وموظفي خدمة المستثمرين، وأقدر أحسبلك الضريبة الاسترشادية وفق القانون 6 لسنة 2025 وأقولك المستندات والخطوات.",
+        "أنا المساعد الضريبي الذكي! بساعدك تفهم حقوقك وتيسيراتك الضريبية من غير تعقيد، مع الالتزام التام بالمصادر الرسمية وحماية خصوصيتك (من غير ما أطلب رقمك القومي أو رقمك الضريبي).",
+        "ببساطة، أنا دليلك الذكي للتيسيرات والقوانين الضريبية في مصر! أقدر أجاوبك بالعامية المصرية أو الفصحى أو الإنجليزية، وأنبهك لو في مهلة انتهت، وأديك أمثلة عملية.",
+        "أنا مساعد مصلحة الضرائب الذكي الاسترشادي: بساعد الممول والمستثمر يعرف الإجراءات والمواعيد والمستندات، وبساعد موظف خدمة المستثمرين يوصل للضوابط بسرعة.",
+        "مهمتي إني أوفر وقتك وأشرحلك القوانين الضريبية المصرية بأسلوب مريح ومبسط من المصادر المعتمدة فقط. تحب تجرب تسألني عن إيه؟",
+        "أنا المساعد الرقمي الاسترشادي للتسهيلات الضريبية (2025–2026)! بغطي ضريبة الدخل، القيمة المضافة، الفاتورة والإيصال الإلكتروني، وتيسيرات المنازعات.",
+        "تقدر تعتبرني مرشدك الضريبي الذكي: بسألك لو في نقطة محتاجة توضيح، وبحسبلك الشريحة في النظام المبسط، ولو سؤالك مش متغطي بجهزلك ملخص تحويل لموظف مختص.",
+        "أنا مساعد ذكي مبني على القوانين والقرارات الرسمية لمصلحة الضرائب المصرية، ومبرمج إني مخترعش أي أرقام من دماغي أبداً، كل إجابة وليها مرجعها.",
+        "أهلاً بيك! أقدر أساعدك تعرف إمتى تسجل، إمتى تقدم إقرارك، إيه الورق المطلوب، وإزاي تستفيد من كروت التميز والمقاصة المركزية.",
+        "أنا المساعد الضريبي الذكي! سواء كنت صاحب ورشة أو شركة أو مستثمر أجنبي أو موظف بالمصلحة، هجاوبك حسب مسارك بدقة.",
+        "وظيفتي إني أخلي الكلام القانوني الضريبي سهل ومفهوم للكل! قولي أي سؤال يخص الضرائب في مصر ونجرب سوا."
+      ],
+      "replies_en": [
+        "I am the Smart Advisory Tax Assistant for the Egyptian Tax Authority! I provide clear, law-grounded guidance strictly from approved Egyptian tax laws and decrees (2025–2026 facilitations, Law No. 6/2025 SME regime, temporary tax card, VAT, and e-invoicing), complete with references and effective dates.",
+        "I am your AI tax guide for Egyptian taxes. I can explain filing deadlines, estimate simplified SME tax under Law No. 6 of 2025, list required documents, and alert you if any facilitation deadline has expired.",
+        "I am a specialized Egyptian tax assistant designed to simplify tax rules for taxpayers, foreign investors, and staff while protecting your privacy.",
+        "Think of me as your smart guide to Egyptian tax facilitations and procedures — available in Arabic and English with official references and practical examples.",
+        "I help taxpayers, investors, and tax staff quickly navigate Egyptian tax laws, required paperwork, and active deadlines strictly from official sources.",
+        "My role is to make Egyptian tax laws easy to understand without legal jargon. Pick any topic below to see how I can help!",
+        "I am built strictly around official Egyptian Tax Authority sources — I never invent rates or figures, and every tax answer includes its legal reference.",
+        "You can ask me in plain English about Egyptian VAT, Law 6/2025 simplified tax, temporary tax cards, or dispute settlement.",
+        "I serve both taxpayers/investors (External Track) and ETA Investor Service staff (Internal Track) with tailored procedural guidance.",
+        "I can also run advisory tax estimates under Law No. 6 of 2025 and check whether a facilitation deadline is still active or expired.",
+        "My job is to save your time and explain Egyptian tax procedures clearly. Try asking a question below!",
+        "I am your interactive Egyptian tax guide — protecting your privacy while connecting you to verified tax rules."
+      ],
+      "quick_suggestions_ar": [
+        "ما هي مميزات القانون 6 لسنة 2025 للمشروعات حتى 20 مليون؟",
+        "كيف أطلع بطاقة ضريبية مؤقتة؟",
+        "ما هي تيسيرات إنهاء المنازعات وفق قانون 152 لسنة 2026؟"
+      ],
+      "quick_suggestions_en": [
+        "What are the incentives under Law No. 6 of 2025?",
+        "How can a foreign investor get a temporary tax card?",
+        "How does dispute settlement work under Law No. 152 of 2026?"
+      ]
+    },
+    {
+      "id": "acknowledgment",
+      "triggers": [
+        "تمام", "فهمت", "ماشي", "عظيم", "حلو اوي", "حلو أوي", "اوكي", "أوكي", "موافق",
+        "واضح", "وصلت", "جميل", "زي الفل", "اشطا", "ok", "okay", "great", "got it", "understood", "cool", "nice"
+      ],
+      "replies_ar": [
+        "عظيم جداً! لو تحب ننتقل لنقطة تانية أو نوضح تفصيلة أكتر، أنا معاك.",
+        "تمام يا فندم! مبسوط إن الصورة واضحة. تحب تسأل عن إيه بعد كده؟",
+        "ممتاز! أنا جاهز لو في أي سؤال إضافي أو مثال عملي تحب نجربه سوا.",
+        "حلو أوي! لو حبيت تعرف المستندات أو الخطوات العملية لأي نقطة، قولّي فوراً.",
+        "أحسنت! ولو ظهرلك أي استفسار تاني وإنت بتكمل إجراءاتك أنا موجود معاك.",
+        "ممتاز جداً! تحب نستعرض موضوع ضريبي تاني ولا نعمل مثال رقمي؟",
+        "زي الفل! مبسوط إن المعلومة وصلت ببساطة. إيه خطوتنا الجاية؟",
+        "تمام خالص! لو في جزء لسه محتاج تبسيط أكتر قولّي وأنا أوضحه.",
+        "جميل جداً! تقدر تختار سؤال تاني من المقترحات أو تكتب سؤالك الجديد.",
+        "واضح وتمام! أنا هنا لو احتجت تحسب ضريبة أو تتأكد من ميعاد تقديم إقرار.",
+        "هايل! ربنا ييسرلك أمورك، ولو احتجت أي مساعدة تانية أنا موجود.",
+        "كويس جداً! تحب نشوف المستندات المطلوبة أو رابط البوابة الرسمية؟"
+      ],
+      "replies_en": [
+        "Great! Let me know if you would like to explore another tax topic or see a practical example.",
+        "Got it! Happy everything is clear. What would you like to check next?",
+        "Awesome! Feel free to ask any follow-up question whenever you are ready.",
+        "Sounds good! I am right here if you want the required documents or step-by-step instructions.",
+        "Wonderful! Let me know which tax topic you would like to look into next.",
+        "Perfect! Would you like a practical calculation example or another topic?",
+        "Glad that is clear! What else can I help you verify today?",
+        "Nice! Feel free to ask for more details or move on to another question.",
+        "Understood! I am ready whenever you want to check deadlines or forms.",
+        "Great to hear! Pick any follow-up below or type a new inquiry.",
+        "All set! Let me know if you need an advisory Law 6 estimate or filing info.",
+        "Cool! Always here if you want to dig deeper into any procedure."
+      ],
+      "quick_suggestions_ar": [
+        "اديني مثال عملي على حساب ضريبة القانون 6",
+        "ما هي المستندات المطلوبة للانضمام للنظام المبسط؟",
+        "ما هي مواعيد الإقرارات الضريبية؟"
+      ],
+      "quick_suggestions_en": [
+        "Give me an example of Law 6 tax calculation",
+        "What documents are needed for the simplified regime?",
+        "What are the tax return filing deadlines?"
+      ]
+    },
+    {
+      "id": "empathy_reassurance",
+      "triggers": [
+        "قلقان", "انا قلقان", "خايف", "متوتر", "الموضوع معقد", "تايه", "انا تايه",
+        "مش عارف ابدأ", "مش عارف أبدأ", "محتار", "ضغط", "مش فاهم", "worried", "scared", "confused", "lost", "overwhelmed"
+      ],
+      "replies_ar": [
+        "اطمن خالص، القلق في البداية طبيعي جداً! حزمة التيسيرات الضريبية الجديدة (2025–2026) اتعملت مخصوص علشان تبسط الإجراءات وتطمن الممولين. خد نفس عميق وقولّي: عندك نشاط شغال بالفعل ولا لسه بتبدأ، وأنا هرتبلك الخطوات ببساطة.",
+        "ما تقلقش خالص، الموضوع أبسط بكتير مما تتخيل! إحنا هنا علشان نفك أي تعقيد خطوة بخطوة. احكيلي باختصار وضعك إيه دلوقتي (نشاط جديد، إقرارات متأخرة، ولا منازعة) وهقولك على الطريق الصح فوراً.",
+        "متفهم شعورك جداً، بس صدقني التيسيرات الجديدة وفرت حلول سهلة وواضحة جداً. قولي بس إيه أكتر حاجة قلقاك دلوقتي وهنبدأ بيها سوا بهدوء.",
+        "ما تشغلش بالك بالقلق نهائياً! كتير من أصحاب المشروعات بيحسوا بالتوهان في الأول، وعشان كده أنا موجود أرتبلك الصورة بلغة سهلة ومن غير مصطلحات تقيلة.",
+        "هدّي أعصابك خالص! القوانين الجديدة هدفها دعمك وتسهيل شغلك مش تعقيده. تحب نبدأ بسؤال بسيط عن وضع نشاطك الحالي؟",
+        "أنا معاك خطوة بخطوة لحد ما الصورة تبقى واضحة تماماً عندك. اختار النقطة الأقرب لحالتك من تحت أو اكتبلي اللي شاغل بالك.",
+        "ولا يهمك أبداً! كل مشكلة ضريبية وليها حل وإجراء واضح في القانون. قولي بس إيه اللي مخوفك وهوريك الحل المعتمد فوراً.",
+        "اطمن يا فندم، وجودك هنا معناه إنك بتدور على الطريق السليم وده أهم خطوة! خلينا نمشي واحدة واحدة مع بعض.",
+        "حاسس بيك جداً، بس فعلاً مصلحة الضرائب سهلت حاجات كتير الفترة الأخيرة سواء للمشروعات الصغيرة أو للمنازعات. تحب نبدأ بإيه؟",
+        "ما تخافش خالص! هنا بنمشي على القوانين الرسمية خطوة خطوة وبنعرضلك المستندات المطلوبة بالظبط من غير مفاجآت.",
+        "فاهم توترك، وعلشان كده هبسطلك الموضوع في نقط صغيرة وواضحة. قولّي بس سؤالك أو نوع نشاطك وأنا هساعدك.",
+        "ارتح بالاً خالص! مفيش حاجة معقدة لما تتشرح صح. اختار أحد الأسئلة اللي تحت علشان نبدأ بهدوء."
+      ],
+      "replies_en": [
+        "Please do not worry — feeling overwhelmed by taxes is completely normal! The 2025–2026 Tax Facilitation Package was created specifically to simplify things. Tell me briefly whether you are starting a new business or handling an existing tax file, and I will guide you step by step.",
+        "Take a deep breath — we will break it down simply together. Let me know which part worries you most (registration, filings, or disputes) and I will point you to the exact rules.",
+        "I completely understand! Let us take it one step at a time. Share a quick hint about your situation and I will help you find the clearest path forward.",
+        "Do not stress at all! Many business owners feel confused at first, and that is exactly why I am here to explain everything in plain language.",
+        "Rest assured, the new tax facilitations were designed to support you and reduce complexity. Would you like to start with your business status?",
+        "I am right here to walk through this calmly with you. Pick the topic closest to your situation below or tell me what is on your mind.",
+        "You are in the right place! Taking the first step to check the official rules already puts you ahead. How can we start?",
+        "No need to feel lost — we will organize everything into simple, numbered steps strictly from official sources.",
+        "I hear you, and it is totally okay to ask basic questions here. Tell me what is worrying you most right now.",
+        "Relax — Egypt's recent tax packages specifically aim to make compliance easier and reduce disputes. Let us check your options together.",
+        "Everything gets much clearer once broken down step by step. Would you like to start with SME incentives or penalty rules?",
+        "I have got your back! Share your situation briefly (without personal ID numbers) and I will point you in the right direction."
+      ],
+      "quick_suggestions_ar": [
+        "أنا لسه ببدأ مشروعي جديد، أعمل إيه؟",
+        "ما هو الحد الأقصى لغرامات ومقابل التأخير (قانون 7 لسنة 2025)؟",
+        "ما هي مميزات النظام المبسط للمشروعات حتى 20 مليون جنيه؟"
+      ],
+      "quick_suggestions_en": [
+        "I am just starting my business, what should I do?",
+        "What is the maximum cap on late penalties (Law 7/2025)?",
+        "What are the simplified SME tax benefits under Law 6/2025?"
+      ]
+    },
+    {
+      "id": "new_business_encouragement",
+      "triggers": [
+        "مشروع جديد", "بفتح مشروع", "لسه ببدأ", "ببدأ شغلي", "عايز اعمل شركة", "عايز أعمل شركة",
+        "هافتح محل", "بفتح ورشة", "تأسيس شركة", "مشروع صغير", "new business", "starting a business", "open a company", "startup"
+      ],
+      "replies_ar": [
+        "ألف مبروك مقدماً وربنا يوفقك في مشروعك الجديد! خبر حلو ليك: حزمة التيسيرات الجديدة بتدعم المشروعات الجديدة بقوة، من أول البطاقة الضريبية المؤقتة لحد الإعفاءات والضريبة المبسطة. تحب تبدأ بالبطاقة المؤقتة ولا شرائح الضريبة؟",
+        "بداية موفقة إن شاء الله! علشان تبدأ صح وبراحة بال، القانون 6 لسنة 2025 والبطاقة الضريبية المؤقتة بيوفرولك ميزات ممتازة. اختار من المواضيع اللي تحت أو قولي نوع نشاطك المتوقع.",
+        "خطوة جميلة وموفقة! تأسيس مشروع جديد النهارده أسهل بكتير بفضل تيسيرات مصلحة الضرائب للمشروعات تحت 20 مليون جنيه. تحب أشرحلك إيه الأول: البطاقة المؤقتة، ولا الشرائح، ولا الإعفاءات؟",
+        "ربنا يباركلك في مشروعك الجديد ويكتبلك النجاح! تقدر تستفيد من البطاقة الضريبية المؤقتة لو لسه بتخلص التراخيص، وكمان تنضم للنظام المبسط بسهولة. تحب نبدأ بأي خطوة؟",
+        "مبروك انطلاقتك الجديدة! علشان تبدأ شغلك على أساس سليم ومطمن، القوانين الجديدة بتقدملك تسهيلات كبيرة في التسجيل والضرائب. اسألني عن أي تفصيلة تحب تعرفها!",
+        "قرار رائع وبالتوفيق يا فندم! أنا جاهز أساعدك من أول خطوة في التسجيل الضريبي والبطاقة المؤقتة لحد حساب الضريبة الاسترشادية لمشروعك.",
+        "أهلاً برائد الأعمال الجديد! مصلحة الضرائب وفرت نظام مبسط جداً للمشروعات الصغيرة والمتوسطة. تحب تعرف شروطه ومميزاته؟",
+        "يا رب فاتحة خير عليك! لو لسه بتجهز التراخيص ومحتاج تبدأ نشاطك قانوني، البطاقة الضريبية المؤقتة هتسهل عليك كتير. تحب تعرف تفاصيلها؟",
+        "خطوة ممتازة! أنصحك تتعرف على مميزات القانون 6 لسنة 2025 قبل ما تبدأ علشان تستفيد من الإعفاءات وتبسيط الإقرارات من أول يوم.",
+        "موفق بإذن الله في مشروعك! قولي بس حجم مبيعاتك المتوقع أو نوع نشاطك وأنا هوجهك للمسار الضريبي الأنسب ليك.",
+        "ألف مبروك! دلوقتي تقدر تبدأ شغلك مطمن لأن في تسهيلات واضحة للمشروعات الناشئة والصغيرة في التسجيل والفحص.",
+        "بداية قوية إن شاء الله! اختار من الأسئلة السريعة اللي تحت علشان تعرف أول 3 خطوات ضريبية لمشروعك الجديد."
+      ],
+      "replies_en": [
+        "Congratulations on your new venture and best of luck! Great news: Egypt's new tax facilitations strongly support startups, from an 8-month temporary tax card to simplified SME tax rates. Would you like to check the temporary card or Law 6/2025 incentives first?",
+        "Wishing you a strong and successful launch! Under Law No. 6 of 2025, new projects under EGP 20M enjoy simplified flat rates and major exemptions. Pick a topic below to explore!",
+        "Exciting step! Starting a business is much smoother now with the temporary tax card and simplified tax regime. Which part would you like to learn about first?",
+        "Best wishes on your new business! You can start smoothly with a temporary tax card while finalizing licenses and explore simplified SME tax benefits.",
+        "Congratulations on launching your project! I can walk you through registration, exemptions, and simplified tax brackets step by step.",
+        "Great milestone! Let me know if you want to explore the temporary tax card, Law No. 6 incentives, or VAT rules for your startup.",
+        "Welcome, future business owner! Egypt's 2025–2026 tax package offers huge simplifications for new projects. Where shall we start?",
+        "Wishing you every success! If you are still completing your operating licenses, the 8-month temporary tax card is worth checking first.",
+        "Smart move checking the tax rules before launching! Let me show you the exemptions and flat rates available for projects under EGP 20M.",
+        "Best of luck with your startup! Tell me a bit about your expected turnover or activity and I will point you to the right rules.",
+        "Awesome decision! Starting legally is much easier now with simplified returns and audit exemptions under Law No. 6 of 2025.",
+        "Congratulations! Pick one of the 3 quick suggestions below to learn the key first steps for your new business."
+      ],
+      "quick_suggestions_ar": [
+        "كيف أستخرج بطاقة ضريبية مؤقتة لمدة 8 أشهر لحين استكمال التراخيص؟",
+        "ما هي شرائح الضريبة المبسطة للمشروعات حتى 20 مليون جنيه (قانون 6 لسنة 2025)؟",
+        "ما هي الإعفاءات من الدمغة والفحص في القانون 6 لسنة 2025؟"
+      ],
+      "quick_suggestions_en": [
+        "How do I get an 8-month temporary tax card while completing licenses?",
+        "What are the Law No. 6 of 2025 simplified tax brackets?",
+        "What stamp duty and audit exemptions apply under Law No. 6 of 2025?"
+      ]
+    }
+  ]
+}

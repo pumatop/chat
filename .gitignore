@@ -1,0 +1,4 @@
+node_modules/
+.env
+kayapi.txt
+backend/data/embeddings_cache.json
