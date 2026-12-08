@@ -68,7 +68,7 @@ export function loadDotEnv(rootDir = DEFAULT_ROOT_DIR) {
 loadDotEnv(DEFAULT_ROOT_DIR);
 
 const PORT = Number(process.env.PORT) || 3000;
-const HOST = process.env.HOST || '127.0.0.1';
+const HOST = process.env.HOST || (process.env.PORT ? '0.0.0.0' : '127.0.0.1');
 
 const MIME_TYPES = {
   '.html': 'text/html; charset=utf-8',
