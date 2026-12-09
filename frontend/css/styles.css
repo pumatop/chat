@@ -682,7 +682,11 @@ select {
   display: flex;
   flex-direction: column;
   gap: 1.35rem;
-  padding-bottom: 1rem;
+  padding-bottom: 1.5rem;
+}
+
+.chat-thread.is-loading-turn {
+  padding-bottom: calc(100dvh - 260px);
 }
 
 .chat-thread[hidden] {

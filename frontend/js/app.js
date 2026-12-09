@@ -603,11 +603,15 @@ function renderActiveThread() {
 
   const thread = els['chat-thread'];
   thread.innerHTML = '';
+  const lastMsg = messages[messages.length - 1];
+  thread.classList.toggle('is-loading-turn', Boolean(lastMsg && lastMsg.isLoading));
+  let lastUserRow = null;
 
   for (const entry of messages) {
     // User Bubble
     const userRow = document.createElement('div');
     userRow.className = 'msg-row msg-user';
+    lastUserRow = userRow;
 
     if (entry.attachmentName) {
       const attTag = document.createElement('span');
@@ -630,7 +634,17 @@ function renderActiveThread() {
     thread.appendChild(botRow);
   }
 
-  els['chat-scroll-area'].scrollTop = els['chat-scroll-area'].scrollHeight;
+  if (lastUserRow) {
+    const scrollArea = els['chat-scroll-area'];
+    requestAnimationFrame(() => {
+      const targetTop = Math.max(0, lastUserRow.offsetTop - scrollArea.offsetTop - 14);
+      if (typeof scrollArea.scrollTo === 'function') {
+        scrollArea.scrollTo({ top: targetTop, behavior: 'smooth' });
+      } else {
+        scrollArea.scrollTop = targetTop;
+      }
+    });
+  }
 }
 
 function updateSendButtonVisibility() {
